@@ -1,0 +1,25 @@
+/** Legacy names for interactive components (shadcn/ui on Radix). */
+export {
+  portalContainer,
+  NpModal as Dialog,
+  NpModalTrigger as DialogTrigger,
+  NpModalClose as DialogClose,
+  NpModalContent as DialogContent,
+  NpModalTitle as DialogTitle,
+  NpModalDescription as DialogDescription,
+  NpModalFooter as DialogFooter,
+  NpTabs as Tabs,
+  NpTabsList as TabsList,
+  NpTabsTrigger as TabsTrigger,
+  NpTabsContent as TabsContent,
+  NpDropdown as DropdownMenu,
+  NpDropdownTrigger as DropdownMenuTrigger,
+  NpDropdownContent as DropdownMenuContent,
+  NpDropdownItem as DropdownMenuItem,
+  NpDropdownSeparator as DropdownMenuSeparator,
+  NpDropdownLabel as DropdownMenuLabel,
+  NpPopover as Popover,
+  NpPopoverTrigger as PopoverTrigger,
+  NpPopoverContent as PopoverContent,
+} from '../np/overlay';
+export { NpToggle as Switch, NpToggleRow as SwitchRow, NpCheckbox as Checkbox } from '../np/core';

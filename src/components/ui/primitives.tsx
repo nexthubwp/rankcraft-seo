@@ -1,0 +1,28 @@
+/** Legacy names used by existing screens and RankCraft SEO Pro (window.RankCraftSEO.ui). */
+export {
+  NpButton as Button,
+  NpLinkButton as LinkButton,
+  NpIconButton as IconButton,
+  NpCard as Card,
+  NpCardHeader as CardHeader,
+  NpCardTitle as CardTitle,
+  NpCardDescription as CardDescription,
+  NpCardContent as CardContent,
+  NpCardFooter as CardFooter,
+  NpBadge as Badge,
+  NpProBadge as ProBadge,
+  NpInput as Input,
+  NpTextarea as Textarea,
+  NpSelect as Select,
+  NpLabel as Label,
+  NpField as Field,
+  NpField as FormField,
+  NpSkeleton as Skeleton,
+  NpProgress as Progress,
+  NpKbd as Kbd,
+  NpTooltip as Tooltip,
+  NpTable as Table,
+  NpAccordion as Accordion,
+  NpRadioGroup as RadioGroup,
+} from '../np/core';
+export type { NpButtonProps as ButtonProps } from '../np/core';
