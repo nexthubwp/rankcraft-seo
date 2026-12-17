@@ -11,11 +11,35 @@
  * specificity, see tailwind.config.js) then style everything.
  */
 .nxseo-app {
-  --nx-bg: #FFFFFF; --nx-fg: #111111; --nx-muted: #F5F5F5; --nx-muted-fg: #737373; --nx-border: #E5E5E5; --nx-dark: #111111; --nx-primary: #000000;
-  --nx-radius: 10px;
-  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 14px; line-height: 1.5; color: var(--nx-fg); letter-spacing: normal;
-  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility;
+  /* PixelCraft design tokens (identical values). */
+  --background: 0 0% 100%;
+  --canvas: 240 5% 97%;
+  --foreground: 240 10% 4%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 4%;
+  --primary: 240 6% 7%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 5% 96%;
+  --secondary-foreground: 240 6% 10%;
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 4% 42%;
+  --accent: 240 5% 95%;
+  --accent-foreground: 240 6% 10%;
+  --border: 240 6% 90%;
+  --input: 240 5% 84%;
+  --ring: 240 6% 10%;
+  --radius: 0.625rem;
+  --sidebar: 240 6% 10%;
+  --sidebar-foreground: 240 5% 70%;
+  --sidebar-accent: 240 5% 17%;
+  --sidebar-border: 240 4% 18%;
+  --nx-bar: 32px; /* WordPress admin bar */
+  /* Older names kept for markup that still reads them. */
+  --nx-bg: hsl(var(--background)); --nx-canvas: hsl(var(--canvas)); --nx-fg: hsl(var(--foreground)); --nx-muted: hsl(var(--muted)); --nx-muted-fg: hsl(var(--muted-foreground)); --nx-border: hsl(var(--border)); --nx-input: hsl(var(--input)); --nx-dark: hsl(var(--sidebar)); --nx-primary: hsl(var(--ring));
+  --nx-sidebar: hsl(var(--sidebar)); --nx-sidebar-fg: hsl(var(--sidebar-foreground)); --nx-sidebar-accent: hsl(var(--sidebar-accent)); --nx-sidebar-border: hsl(var(--sidebar-border)); --nx-radius: var(--radius);
+  font-family: 'Geist Variable', system-ui, sans-serif;
+  font-size: 14px; line-height: 1.5; color: hsl(var(--foreground)); letter-spacing: normal;
+  -webkit-font-smoothing: antialiased;
 }
 .nxseo-app *, .nxseo-app *::before, .nxseo-app *::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: var(--nx-border); }
 .nxseo-app :is(h1, h2, h3, h4, h5, h6, p, blockquote, figure, dl, dd, pre) { margin: 0; padding: 0; color: inherit; font-size: inherit; line-height: inherit; font-weight: inherit; letter-spacing: inherit; }
@@ -34,21 +58,32 @@
 .nxseo-app :is(span, a, button, label, p, li, td, th) > svg { display: inline-block; }
 .nxseo-app code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; background: var(--nx-muted); color: var(--nx-fg); padding: 1px 5px; border-radius: 4px; }
 .nxseo-app pre code { background: none; padding: 0; color: inherit; }
+.nxseo-app pre { max-width: 100%; overflow-x: auto; }
 .nxseo-app hr { border: 0; border-top: 1px solid var(--nx-border); margin: 0; height: 0; }
-.nxseo-app :focus-visible { outline: 2px solid var(--nx-primary); outline-offset: 2px; }
-.nxseo-app ::selection { background: #111111; color: #FFFFFF; }
-.nxseo-app input::placeholder, .nxseo-app textarea::placeholder { color: #A3A3A3; opacity: 1; }
+.nxseo-app :focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+.nxseo-app aside :focus-visible, .nxseo-app .nx-sidebar :focus-visible { outline-color: #fff; }
+.nxseo-app input:focus, .nxseo-app textarea:focus, .nxseo-app select:focus { box-shadow: none; outline: none; border-color: hsl(var(--input)); }
+.nxseo-app input:focus-visible, .nxseo-app textarea:focus-visible, .nxseo-app select:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+.nxseo-app .tabular { font-variant-numeric: tabular-nums; }
+.nxseo-app input::placeholder, .nxseo-app textarea::placeholder { color: hsl(var(--muted-foreground)); opacity: 1; }
 /* Native select arrow (monochrome, no WP blue chevron). */
-.nxseo-app select.nx-select { -webkit-appearance: none; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; background-size: 16px; padding-right: 32px; }
+.nxseo-app select.nx-select { -webkit-appearance: none; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2371717A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; background-size: 16px; padding-right: 32px; }
 .nxseo-app input[type="checkbox"], .nxseo-app input[type="radio"] { accent-color: #000000; }
 /* Thin neutral scrollbars for horizontally scrolling tables and tab bars. */
-.nxseo-app .nx-scroll { scrollbar-width: thin; scrollbar-color: #D4D4D4 transparent; }
+.nxseo-app .nx-scroll { scrollbar-width: thin; scrollbar-color: #D4D4D8 transparent; }
 .nxseo-app .nx-scroll::-webkit-scrollbar { height: 6px; width: 6px; }
-.nxseo-app .nx-scroll::-webkit-scrollbar-thumb { background: #D4D4D4; border-radius: 6px; }
+.nxseo-app .nx-scroll::-webkit-scrollbar-thumb { background: #D4D4D8; border-radius: 6px; }
+
+@media (max-width: 782px) { .nxseo-app { --nx-bar: 46px; } }
+.nxseo-app .nx-scroll-dark { scrollbar-color: #3F3F46 transparent; }
+.nxseo-app .nx-scroll-dark::-webkit-scrollbar-thumb { background: #3F3F46; }
 
 /* Admin chrome on RankCraft screens. */
 body.rankcraft-seo-admin #wpcontent { padding-left: 0; }
-body.rankcraft-seo-admin #wpbody-content { padding-bottom: 0; }
+body.rankcraft-seo-admin #wpbody-content { padding-bottom: 0; float: none; }
+body.rankcraft-seo-admin #wpbody { background: hsl(240 5% 97%); }
+body.rankcraft-seo-admin #screen-meta, body.rankcraft-seo-admin #screen-meta-links { display: none; }
+@media (max-width: 782px) { body.rankcraft-seo-admin.auto-fold #wpcontent { padding-left: 0; } }
 body.rankcraft-seo-admin .nxseo-wrap { margin: 0; }
 body.rankcraft-seo-admin #wpfooter { display: none; }
 body.rankcraft-seo-admin #wpbody-content > .notice, body.rankcraft-seo-admin #wpbody-content > .updated, body.rankcraft-seo-admin #wpbody-content > .error { margin: 16px 24px 0; }
@@ -60,16 +95,20 @@ body.rankcraft-seo-admin #toplevel_page_rankcraft-seo.wp-has-current-submenu > a
 .nxseo-portal-host { position: relative; z-index: 100000; }
 
 /* Tables (pages write raw <th>/<td>; utilities on a cell still win). */
-.nxseo-app .nx-table > thead > tr > th { height: 40px; padding: 0 12px; text-align: left; vertical-align: middle; font-size: 12px; font-weight: 500; color: #737373; white-space: nowrap; border-bottom: 1px solid #E5E5E5; background: transparent; }
-.nxseo-app .nx-table > tbody > tr > td { padding: 10px 12px; vertical-align: middle; color: #111111; border-bottom: 1px solid #E5E5E5; line-height: 20px; }
-.nxseo-app .nx-table > tbody > tr:last-child > td { border-bottom: 0; }
-.nxseo-app .nx-table > tbody > tr { transition: background-color .12s; }
-.nxseo-app .nx-table > tbody > tr:hover > td { background: #FAFAFA; }
-.nxseo-app .nx-table :is(th, td):first-child { padding-left: 4px; }
-.nxseo-app .nx-table :is(th, td):last-child { padding-right: 4px; }
+/* PixelCraft table: muted 12px header with a bottom rule, 10px x 12px cells, 20px at the card edges, row rules. */
+.nxseo-app .nx-table > thead { border-bottom: 1px solid hsl(var(--border)); font-size: 12px; line-height: 1rem; color: hsl(var(--muted-foreground)); }
+.nxseo-app .nx-table > thead > tr > th { padding: 10px 12px; text-align: left; vertical-align: middle; font-weight: 500; white-space: nowrap; background: transparent; }
+.nxseo-app .nx-table > tbody > tr { border-bottom: 1px solid hsl(var(--border)); }
+.nxseo-app .nx-table > tbody > tr:last-child { border-bottom: 0; }
+.nxseo-app .nx-table > tbody > tr > td { padding: 10px 12px; vertical-align: middle; }
+.nxseo-app .nx-table :is(th, td):first-child { padding-left: 20px; }
+.nxseo-app .nx-table :is(th, td):last-child { padding-right: 20px; }
 .nxseo-app .nx-table :is(th, td).text-right { text-align: right; }
-.nxseo-app .nx-table td a:not([class*="inline-flex"]) { text-decoration: underline; text-decoration-color: #D4D4D4; text-underline-offset: 3px; }
-.nxseo-app .nx-table td a:not([class*="inline-flex"]):hover { text-decoration-color: #111111; }
+/* A table inside padded card content runs to the card edges, as in PixelCraft. */
+.nxseo-app :is(.p-5, .px-5) > .nx-table-wrap { margin-left: -20px; margin-right: -20px; width: auto; max-width: none; }
+.nxseo-app .nx-table td a:not([class*="inline-flex"]):not([class*="flex"]) { text-decoration: underline; text-decoration-color: hsl(var(--input)); text-underline-offset: 3px; }
+.nxseo-app .nx-table td a:not([class*="inline-flex"]):not([class*="flex"]):hover { text-decoration-color: hsl(var(--foreground)); }
+@media (prefers-reduced-motion: reduce) { .nxseo-app *, .nxseo-app *::before { animation: none !important; transition: none !important; } }
 @media (max-width: 767px) {
   .nxseo-app .nx-table:has(tr > :nth-child(4)) { min-width: 640px; }
   .nxseo-app .nx-table:not(:has(tr > :nth-child(4))) td { overflow-wrap: anywhere; }
@@ -79,5 +118,32 @@ body.rankcraft-seo-admin #toplevel_page_rankcraft-seo.wp-has-current-submenu > a
 /* Consecutive fields and setting rows in a plain container (not grid/flex/space-y, which set their own gaps). */
 .nxseo-app :not(.grid):not(.flex):not([class*="space-y"]):not([class*="gap-"]) > .nx-field + .nx-field { margin-top: 16px; }
 .nxseo-app :not(.grid):not(.flex):not([class*="space-y"]):not([class*="gap-"]) > .nx-toggle-row + .nx-field { margin-top: 14px; }
-.nxseo-app :not(.grid):not(.flex):not([class*="space-y"]):not([class*="gap-"]) > .nx-field + .nx-toggle-row { margin-top: 14px; padding-top: 14px; border-top: 1px solid #F5F5F5; }
+.nxseo-app :not(.grid):not(.flex):not([class*="space-y"]):not([class*="gap-"]) > .nx-field + .nx-toggle-row { margin-top: 14px; padding-top: 14px; border-top: 1px solid hsl(var(--border)); }
 .nxseo-app :not(.grid):not(.flex):not([class*="space-y"]):not([class*="gap-"]) > :is(.nx-field, .nx-toggle-row) + :not(.nx-field):not(.nx-toggle-row):not(.sticky) { margin-top: 16px; }
+
+/* WordPress admin notices shown inside the app (moved after .wp-header-end by WordPress). */
+.nxseo-app hr.nx-notices-anchor { display: none; }
+.nxseo-app main > .notice, .nxseo-app main > .updated, .nxseo-app main > .error { box-sizing: border-box; max-width: 1240px; margin: 0 auto 16px; padding: 12px 16px; background: hsl(var(--background)); border: 1px solid hsl(var(--border)); border-left: 3px solid hsl(var(--primary)); border-radius: var(--radius); box-shadow: 0 1px 2px 0 rgb(9 9 11 / 0.04); font-size: 13px; line-height: 20px; color: hsl(var(--foreground)); position: relative; }
+.nxseo-app main > .notice-success, .nxseo-app main > .updated { border-left-color: #059669; }
+.nxseo-app main > .notice-warning { border-left-color: #D97706; }
+.nxseo-app main > .notice-error, .nxseo-app main > .error { border-left-color: #DC2626; }
+.nxseo-app main > .notice p { margin: 0; padding: 0; }
+.nxseo-app main > .notice p + p { margin-top: 4px; }
+.nxseo-app main > .notice a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.nxseo-app main > .notice .notice-dismiss { position: absolute; top: 8px; right: 8px; padding: 4px; border: 0; background: none; cursor: pointer; }
+
+/* Toasts (sonner) bring their own spacing; the reset above would remove it. Same rules as PixelCraft. */
+.nxseo-app [data-sonner-toast][data-styled='true'] { padding: 14px 16px; border: 1px solid hsl(var(--border)); color: hsl(var(--foreground)); }
+.nxseo-app [data-sonner-toast] [data-icon] { margin-right: 4px; }
+
+/* PixelCraft Section: a card whose body holds setting rows shows them as full-width rows (16 px x 20 px,
+   a rule between rows, a rule under the card header). Any other block among the rows becomes a row too. */
+.nxseo-app .nx-card-content:has(> .nx-toggle-row) { padding: 0 !important; }
+.nxseo-app .nx-card-header + .nx-card-content:has(> .nx-toggle-row) { margin-top: 16px; border-top: 1px solid hsl(var(--border)); }
+.nxseo-app .nx-card-content:has(> .nx-toggle-row) > * { margin: 0 !important; padding: 16px 20px !important; border-top-width: 0 !important; border-bottom: 1px solid hsl(var(--border)) !important; }
+.nxseo-app .nx-card-content:has(> .nx-toggle-row) > :last-child { border-bottom-width: 0 !important; }
+.nxseo-app .nx-card-content:has(> .nx-toggle-row) > .nx-table-wrap { padding: 0 !important; }
+
+/* Tab rows scroll sideways without a visible scrollbar (it read as a second menu line). */
+.nxseo-app .nx-tabs { scrollbar-width: none; }
+.nxseo-app .nx-tabs::-webkit-scrollbar { display: none; }

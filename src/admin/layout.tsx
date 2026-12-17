@@ -1,11 +1,12 @@
 /**
- * RankCraft SEO app shell: AppSidebar, AppHeader (breadcrumb, search, notifications,
- * help, account, plan), mobile navigation drawer and the sticky save bar.
+ * RankCraft SEO app shell: the PixelCraft AppLayout (same sidebar, header, content width and
+ * behaviour) with RankCraft branding and SEO navigation. RankCraft SEO Pro renders its pages
+ * inside this same frame; there is no separate Pro dashboard.
  */
 import React, { useMemo, useState } from 'react';
 import {
-  ArrowLeftRight, Bell, BookOpen, Braces, ChartLine, ChevronDown, ChevronRight, CircleHelp, ExternalLink, FileSearch, FileText, FileX, Heading, Image as ImageIcon, Info,
-  LayoutDashboard, Link2, ListChecks, Lock, MapPin, Menu, Mic, Network, Newspaper, PlayCircle, Puzzle, Search, Settings, Settings2, Shuffle, ShoppingBag, Sparkles, TrendingUp, User, Wrench, AlertTriangle, XCircle, BarChart3, Cloud,
+  ArrowRight, Bell, BookOpen, Braces, ChartLine, ClipboardCheck, FileSearch, FileX, Gauge, Heading, Link2, MapPin, Menu as MenuIcon, Network, PanelLeft, Puzzle, ScanSearch, Search,
+  Settings2, ShieldCheck, Shuffle, Sparkles, TrendingUp,
 } from 'lucide-react';
 import { __, sprintf } from '@wordpress/i18n';
 import { useApp } from './context';
@@ -15,201 +16,193 @@ import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
-import { Kbd } from '@/components/ui/data';
-import {
-  Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger,
-  Popover, PopoverContent, PopoverTrigger, Sheet, SheetContent, SheetTitle,
-} from '@/components/ui/overlay';
+import { Card } from '@/components/ui/card';
+import * as TooltipPrimitive from '@radix-ui/react-tooltip';
+import { Dialog, DialogContent, DialogTitle, DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuTrigger, portalContainer, SectionTabsContext, type SectionLink } from '@/components/ui/overlay';
+import { NpEmptyState } from '@/components/np/feedback';
+import { MembershipFree, ProLock } from '@/components/pro';
 
 const PRO_ROUTES: Record<string, string> = { redirections: 'redirects', local: 'local_seo', woocommerce: 'woocommerce_seo', ai: 'ai', analytics: 'search_console' };
 
 /* ------------------------------------------------------------------ Navigation model */
 type Icon = React.ComponentType<{ className?: string }>;
-interface NavItem { key: string; route: string; tab?: string; label: string; icon: Icon; proOnly?: boolean; description?: string }
-interface NavGroup { label: string; items: NavItem[] }
+interface Spec { id: string; label: string; icon: Icon; routes: string[]; tab?: string; pro?: boolean; description?: string }
+interface NavItem extends Spec { available: string[]; locked: boolean }
 
-const ICONS: Record<string, Icon> = {
-  dashboard: LayoutDashboard, analyzer: FileSearch, content: FileText, titles: Heading, schema: Braces, sitemap: Network, redirections: Shuffle, images: ImageIcon,
-  'link-tools': Link2, local: MapPin, woocommerce: ShoppingBag, ai: Sparkles, analytics: ChartLine, 'rank-tracker': TrendingUp, settings: Settings, import: ArrowLeftRight,
-  modules: Puzzle, status: Wrench, 'news-sitemap': Newspaper, 'video-sitemap': PlayCircle, podcast: Mic, reports: BarChart3, 'pro-settings': Settings2, hub: Cloud,
-};
-
-/** Groups and order. Routes that are not registered on this site are skipped, except Pro-only items (shown locked). */
-const LAYOUT: { label: string; items: (string | [string, string, string] | ['pro', string])[] }[] = [
-  { label: __('Overview', 'rankcraft-seo'), items: ['dashboard', 'analytics', ['pro', 'rank-tracker'], 'reports'] },
-  { label: __('Optimize', 'rankcraft-seo'), items: ['analyzer', 'content', 'titles', 'schema', 'images', ['pro', 'link-tools'], 'ai'] },
-  { label: __('Technical SEO', 'rankcraft-seo'), items: ['sitemap', 'news-sitemap', 'video-sitemap', 'podcast', 'redirections', ['redirections', '404', __('404 Monitor', 'rankcraft-seo')]] },
-  { label: __('Business', 'rankcraft-seo'), items: ['local', 'woocommerce'] },
-  { label: __('System', 'rankcraft-seo'), items: ['settings', 'modules', 'import', 'status', 'pro-settings', 'hub'] },
+/** The sixteen RankCraft SEO sections, in order. A section can hold several pages, shown as tabs. */
+const SPECS: Spec[] = [
+  { id: 'overview', label: __('SEO Overview', 'rankcraft-seo'), icon: Gauge, routes: ['dashboard'] },
+  { id: 'plugins', label: __('SEO Plugins', 'rankcraft-seo'), icon: Puzzle, routes: ['modules'] },
+  { id: 'analytics', label: __('Analytics', 'rankcraft-seo'), icon: ChartLine, routes: ['analytics'] },
+  { id: 'analysis', label: __('SEO Analysis', 'rankcraft-seo'), icon: FileSearch, routes: ['analyzer'] },
+  { id: 'titles', label: __('Titles & Meta', 'rankcraft-seo'), icon: Heading, routes: ['titles'] },
+  { id: 'appearance', label: __('Search Appearance', 'rankcraft-seo'), icon: ScanSearch, routes: ['content', 'images'] },
+  { id: 'sitemap', label: __('XML Sitemap', 'rankcraft-seo'), icon: Network, routes: ['sitemap', 'news-sitemap', 'video-sitemap', 'podcast'] },
+  { id: 'schema', label: __('Schema', 'rankcraft-seo'), icon: Braces, routes: ['schema'] },
+  { id: 'redirects', label: __('Redirects', 'rankcraft-seo'), icon: Shuffle, routes: ['redirections'] },
+  { id: '404', label: __('404 Monitor', 'rankcraft-seo'), icon: FileX, routes: ['redirections'], tab: '404' },
+  { id: 'rank-tracker', label: __('Keyword Rank Tracker', 'rankcraft-seo'), icon: TrendingUp, routes: ['rank-tracker'], pro: true, description: __('Track positions, groups and search visibility for the keywords you choose, from your own Search Console data.', 'rankcraft-seo') },
+  { id: 'audit', label: __('SEO Audit', 'rankcraft-seo'), icon: ClipboardCheck, routes: ['reports'], pro: true, description: __('Scheduled SEO reports with score trends, issues and search performance, sent by email.', 'rankcraft-seo') },
+  { id: 'ai', label: __('AI SEO', 'rankcraft-seo'), icon: Sparkles, routes: ['ai'] },
+  { id: 'linking', label: __('Internal Linking', 'rankcraft-seo'), icon: Link2, routes: ['link-tools'], pro: true, description: __('Find orphan content and broken links, edit SEO metadata in bulk with CSV, and analyze competitor pages.', 'rankcraft-seo') },
+  { id: 'local', label: __('Local SEO', 'rankcraft-seo'), icon: MapPin, routes: ['local', 'woocommerce'] },
+  { id: 'settings', label: __('Settings', 'rankcraft-seo'), icon: Settings2, routes: ['settings', 'import', 'status', 'pro-settings'] },
 ];
-const PRO_ONLY: Record<string, { label: string; description: string }> = {
-  'rank-tracker': { label: __('Rank Tracker', 'rankcraft-seo'), description: __('Track positions, groups and search visibility for the keywords you choose, from your own Search Console data.', 'rankcraft-seo') },
-  'link-tools': { label: __('Link Tools', 'rankcraft-seo'), description: __('Find orphan content and broken links, edit SEO metadata in bulk with CSV, and analyze competitor pages.', 'rankcraft-seo') },
+
+/** PixelCraft's Membership screen (sidebar footer, header button). With Pro installed it is the NextPress Hub page. */
+const MEMBERSHIP: NavItem = { id: 'membership', label: __('Membership', 'rankcraft-seo'), icon: ShieldCheck, routes: ['hub'], available: [], locked: false };
+
+/** Tab labels where a page's own name would repeat the section name. */
+const TAB_LABEL: Record<string, string> = {
+  sitemap: __('XML Sitemap', 'rankcraft-seo'), settings: __('General', 'rankcraft-seo'), local: __('Local SEO', 'rankcraft-seo'),
 };
 
-function useNav(): NavGroup[] {
+function useNav(): NavItem[] {
   const { data } = useApp();
   return useMemo(() => {
-    const pages = new Map(data.pages.map((p) => [p.route, p]));
-    const used = new Set<string>(['wizard']);
-    const groups: NavGroup[] = LAYOUT.map((g) => ({
-      label: g.label,
-      items: g.items.flatMap((it): NavItem[] => {
-        if (typeof it === 'string') {
-          const p = pages.get(it);
-          if (!p) return [];
-          used.add(it);
-          return [{ key: it, route: it, label: p.label, icon: ICONS[it] ?? FileText }];
-        }
-        if (it[0] === 'pro') {
-          const route = it[1];
-          const p = pages.get(route);
-          used.add(route);
-          if (p) return [{ key: route, route, label: p.label, icon: ICONS[route] ?? FileText }];
-          return [{ key: route, route, label: PRO_ONLY[route].label, icon: ICONS[route] ?? FileText, proOnly: true, description: PRO_ONLY[route].description }];
-        }
-        const [route, tab, label] = it as [string, string, string];
-        if (!pages.has(route) || (tab === '404' && data.modules && data.modules.monitor_404 === false)) return [];
-        return [{ key: `${route}-${tab}`, route, tab, label, icon: FileX }];
-      }),
-    }));
-    // Pages registered by extensions that the layout does not know yet.
-    const extra = data.pages.filter((p) => !used.has(p.route));
-    if (extra.length) groups[groups.length - 1].items.push(...extra.map((p) => ({ key: p.route, route: p.route, label: p.label, icon: ICONS[p.route] ?? FileText })));
-    return groups.filter((g) => g.items.length);
-  }, [data.pages, data.modules]);
+    const have = new Set(data.pages.map((p) => p.route));
+    const items: NavItem[] = SPECS.map((s) => {
+      const available = s.routes.filter((r) => have.has(r));
+      return { ...s, available, locked: !!s.pro && available.length === 0 };
+    });
+    // Pages added by extensions that no section lists yet: shown as tabs under Settings.
+    const known = new Set(SPECS.flatMap((s) => s.routes).concat('wizard', 'hub'));
+    const extra = data.pages.filter((p) => !known.has(p.route)).map((p) => p.route);
+    if (extra.length) items[items.length - 1].available.push(...extra);
+    return items;
+  }, [data.pages]);
 }
 
-function isActive(item: NavItem, route: string, params: URLSearchParams): boolean {
-  if (item.route !== route) return false;
-  const tab = params.get('tab');
-  if (item.tab) return tab === item.tab;
-  if (route === 'redirections') return tab !== '404';
-  return true;
+/** The section the current screen belongs to. */
+function activeItem(items: NavItem[], route: string, params: URLSearchParams): NavItem | undefined {
+  if (route === 'redirections') return items.find((i) => i.id === (params.get('tab') === '404' ? '404' : 'redirects'));
+  return items.find((i) => i.tab === undefined && i.available.includes(route));
 }
+
+/** In-app views for sections without a page on this site (a locked Pro feature, or Local SEO switched off). */
+type Virtual = { item: NavItem } | null;
+const VirtualContext = React.createContext<{ virtual: Virtual; setVirtual: (v: Virtual) => void }>({ virtual: null, setVirtual: () => undefined });
 
 /* ------------------------------------------------------------------ Logo */
-export function RankCraftMark({ className }: { className?: string }) {
+export function RankCraftMark({ className, inverted }: { className?: string; inverted?: boolean }) {
   return (
     <svg viewBox="0 0 32 32" className={cn('size-7 shrink-0', className)} aria-hidden="true">
-      <rect width="32" height="32" rx="8" fill="#000" />
-      <path fill="#fff" fillRule="evenodd" d="M9.5 8H17a5 5 0 0 1 2.5 9.33L23 24h-4l-3-6h-3v6H9.5zM13 11v4h3.8a2 2 0 0 0 0-4z" />
+      <rect width="32" height="32" rx="7" fill={inverted ? '#FFFFFF' : '#18181B'} />
+      <path fill={inverted ? '#18181B' : '#FFFFFF'} fillRule="evenodd" d="M9.5 8H17a5 5 0 0 1 2.5 9.33L23 24h-4l-3-6h-3v6H9.5zM13 11v4h3.8a2 2 0 0 0 0-4z" />
     </svg>
   );
 }
 
-function PlanBadge() {
-  const { data } = useApp();
-  const pro = Boolean(data.pro?.active);
-  return pro ? <Badge variant="pro">PRO</Badge> : <Badge variant="outline">{__('Free', 'rankcraft-seo')}</Badge>;
+/* ------------------------------------------------------------------ Tooltips (PixelCraft) */
+function SideTip({ show, text, children }: { show: boolean; text: string; children: React.ReactElement }) {
+  if (!show) return children;
+  return (
+    <TooltipPrimitive.Root>
+      <TooltipPrimitive.Trigger asChild>{children}</TooltipPrimitive.Trigger>
+      <TooltipPrimitive.Portal container={portalContainer()}>
+        <TooltipPrimitive.Content side="right" sideOffset={6} className="z-[100003] max-w-64 rounded-md bg-primary px-2.5 py-1.5 text-xs text-primary-foreground shadow-lg">{text}</TooltipPrimitive.Content>
+      </TooltipPrimitive.Portal>
+    </TooltipPrimitive.Root>
+  );
+}
+function HeaderTip({ text, children }: { text: string; children: React.ReactElement }) {
+  return (
+    <TooltipPrimitive.Root>
+      <TooltipPrimitive.Trigger asChild>{children}</TooltipPrimitive.Trigger>
+      <TooltipPrimitive.Portal container={portalContainer()}>
+        <TooltipPrimitive.Content side="bottom" sideOffset={6} className="z-[100003] max-w-64 rounded-md bg-primary px-2.5 py-1.5 text-xs text-primary-foreground shadow-lg">{text}</TooltipPrimitive.Content>
+      </TooltipPrimitive.Portal>
+    </TooltipPrimitive.Root>
+  );
 }
 
 /* ------------------------------------------------------------------ Sidebar */
-function ProLockedDialog({ item, onClose }: { item: NavItem | null; onClose: () => void }) {
-  const { data, navigate } = useApp();
-  return (
-    <Dialog open={!!item} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent>
-        <DialogHeader>
-          <div className="mb-2 inline-flex size-10 items-center justify-center rounded-lg border border-neutral-200"><Lock className="size-4" aria-hidden /></div>
-          <DialogTitle className="flex items-center gap-2">{item?.label} <Badge variant="pro">PRO</Badge></DialogTitle>
-          <DialogDescription>{item?.description}</DialogDescription>
-        </DialogHeader>
-        <p className="text-[13px] leading-5 text-neutral-500">{__('RankCraft SEO Pro is included with an eligible NextPress Hub membership. Your existing settings and data are kept either way.', 'rankcraft-seo')}</p>
-        <DialogFooter>
-          <Button variant="outline" onClick={onClose}>{__('Close', 'rankcraft-seo')}</Button>
-          {data.proInstalled ? (
-            <Button onClick={() => { onClose(); navigate('hub'); }}>{__('Check membership', 'rankcraft-seo')}</Button>
-          ) : data.showUpgrade && data.upgradeUrl ? (
-            <Button asChild><a href={data.upgradeUrl} target="_blank" rel="noopener noreferrer">{__('Learn about Pro', 'rankcraft-seo')}<ExternalLink /></a></Button>
-          ) : null}
-        </DialogFooter>
-      </DialogContent>
-    </Dialog>
-  );
+const SIDEBAR_KEY = 'rankcraft-seo-sidebar';
+const storedCollapsed = () => { try { return window.localStorage.getItem(SIDEBAR_KEY) === '1'; } catch { return false; } };
+
+function pageUrl(slug: string | undefined, route: string, tab?: string): string {
+  const u = new URL(window.location.href);
+  u.search = '';
+  u.searchParams.set('page', slug ?? (route === 'dashboard' ? 'rankcraft-seo' : `rankcraft-seo-${route}`));
+  if (tab) u.searchParams.set('tab', tab);
+  return u.pathname + u.search;
 }
 
-function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
+function Sidebar({ collapsed, mobile, close, toggle }: { collapsed: boolean; mobile: boolean; close: () => void; toggle: () => void }) {
   const { data, route, params, navigate } = useApp();
-  const groups = useNav();
-  const [locked, setLocked] = useState<NavItem | null>(null);
-  return (
-    <>
-      <nav className="flex flex-col gap-5 px-3 py-4" aria-label={__('RankCraft SEO', 'rankcraft-seo')}>
-        {groups.map((g) => (
-          <div key={g.label}>
-            <p className="mb-1 px-2 text-[11px] font-medium uppercase tracking-[0.06em] text-neutral-400">{g.label}</p>
-            <ul className="flex flex-col gap-0.5">
-              {g.items.map((it) => {
-                const active = isActive(it, route, params);
-                const ItemIcon = it.icon;
-                const proLocked = it.proOnly || (PRO_ROUTES[it.route] === 'ai' && data.features.ai && !data.features.ai.available);
-                return (
-                  <li key={it.key}>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        if (it.proOnly) { setLocked(it); return; }
-                        navigate(it.tab ? `${it.route}?tab=${it.tab}` : it.route);
-                        onNavigate?.();
-                      }}
-                      aria-current={active ? 'page' : undefined}
-                      className={cn(
-                        'group flex h-8 w-full items-center gap-2.5 rounded-md px-2 text-left text-[13px] transition-colors',
-                        active ? 'bg-neutral-900 font-medium text-white' : 'text-neutral-600 hover:bg-neutral-100 hover:text-neutral-900'
-                      )}
-                    >
-                      <ItemIcon className={cn('size-4 shrink-0', active ? 'text-white' : 'text-neutral-400 group-hover:text-neutral-900')} />
-                      <span className="min-w-0 flex-1 truncate">{it.label}</span>
-                      {proLocked && <span className={cn('rounded border border-solid px-1 text-[9px] font-semibold leading-[14px] tracking-wide', active ? 'border-white/40 text-white' : 'border-neutral-300 text-neutral-500')}>PRO</span>}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        ))}
-      </nav>
-      <ProLockedDialog item={locked} onClose={() => setLocked(null)} />
-    </>
-  );
-}
-
-function SidebarFooter() {
-  const { data, navigate } = useApp();
+  const { virtual, setVirtual } = React.useContext(VirtualContext);
+  const items = useNav();
+  const current = virtual ? virtual.item : activeItem(items, route, params);
   const pro = data.pro;
+  const status = pro?.active ? __('Pro active', 'rankcraft-seo') : data.proInstalled ? __('Pro locked', 'rankcraft-seo') : __('Free edition', 'rankcraft-seo');
+  const open = (n: NavItem) => {
+    close();
+    if (n.available.length === 0) { setVirtual({ item: n }); return; }
+    setVirtual(null);
+    navigate(n.tab ? `${n.available[0]}?tab=${n.tab}` : n.available[0]);
+  };
+  const membership = () => {
+    close();
+    if (data.pages.some((p) => p.route === 'hub')) { setVirtual(null); navigate('hub'); }
+    else setVirtual({ item: MEMBERSHIP });
+  };
   return (
-    <div className="border-t border-neutral-200 p-3">
-      <div className="rounded-lg border border-neutral-200 p-3">
-        <div className="flex items-center justify-between gap-2">
-          <p className="text-[13px] font-medium text-neutral-900">{pro?.active ? __('RankCraft SEO Pro', 'rankcraft-seo') : __('RankCraft SEO Free', 'rankcraft-seo')}</p>
-          <PlanBadge />
-        </div>
-        <p className="mt-1 text-xs leading-5 text-neutral-500">
-          {pro?.active ? (pro.plan ? sprintf(/* translators: %s: plan name */ __('Membership: %s', 'rankcraft-seo'), pro.plan) : __('Membership active', 'rankcraft-seo')) : data.proInstalled ? (pro?.message || __('Pro is installed but not active.', 'rankcraft-seo')) : sprintf(/* translators: %s: version */ __('Version %s', 'rankcraft-seo'), data.version)}
-        </p>
-        {data.proInstalled && !pro?.active && <Button size="sm" variant="outline" className="mt-2 w-full" onClick={() => navigate('hub')}>{__('Check membership', 'rankcraft-seo')}</Button>}
+    <aside
+      className={cn(
+        'nx-sidebar z-[9991] flex h-[calc(100vh-var(--nx-bar))] shrink-0 flex-col bg-sidebar text-sidebar-foreground transition-[width] duration-200',
+        'fixed left-0 top-[var(--nx-bar)] lg:sticky',
+        collapsed ? 'w-16' : 'w-60',
+        mobile ? 'translate-x-0' : 'max-lg:-translate-x-full'
+      )}
+      data-testid="app-sidebar"
+      data-collapsed={collapsed || undefined}
+    >
+      <div className={cn('flex h-14 shrink-0 items-center gap-2.5 border-b border-solid border-sidebar-border', collapsed ? 'justify-center' : 'px-4')}>
+        <RankCraftMark inverted />
+        {!collapsed && <span className="text-[15px] font-semibold tracking-tight text-white">RankCraft SEO</span>}
       </div>
-    </div>
-  );
-}
-
-function Brand() {
-  const { navigate } = useApp();
-  return (
-    <button type="button" onClick={() => navigate('dashboard')} className="flex items-center gap-2.5" aria-label={__('RankCraft SEO dashboard', 'rankcraft-seo')}>
-      <RankCraftMark />
-      <span className="text-[15px] font-semibold tracking-[-0.01em] text-neutral-900">RankCraft SEO</span>
-    </button>
-  );
-}
-
-export function AppSidebar() {
-  return (
-    <aside className="sticky top-8 hidden h-[calc(100vh-32px)] w-[248px] shrink-0 flex-col border-r border-neutral-200 bg-white xl:flex">
-      <div className="flex h-14 shrink-0 items-center border-b border-neutral-200 px-5"><Brand /></div>
-      <div className="nx-scroll min-h-0 flex-1 overflow-y-auto"><SidebarNav /></div>
-      <SidebarFooter />
+      <nav aria-label="RankCraft SEO" className="nx-scroll nx-scroll-dark flex-1 space-y-0.5 overflow-y-auto p-2.5">
+        {items.map((n) => {
+          const on = current?.id === n.id;
+          const first = n.available[0];
+          const slug = data.pages.find((p) => p.route === first)?.slug;
+          const showPro = n.locked || (n.id === 'ai' && data.features.ai && !data.features.ai.available);
+          const link = (
+            <a
+              key={n.id}
+              href={first ? pageUrl(slug, first, n.tab) : '#'}
+              onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; e.preventDefault(); open(n); }}
+              aria-current={on ? 'page' : undefined}
+              aria-label={collapsed ? n.label : undefined}
+              data-route={n.tab ? `${first}?tab=${n.tab}` : first ?? n.id}
+              data-nav={n.id}
+              className={cn('flex h-9 items-center gap-3 rounded-md text-sm transition-colors', collapsed ? 'justify-center' : 'px-2.5', on ? 'bg-sidebar-accent font-medium text-white' : 'hover:bg-sidebar-accent/60 hover:text-white')}
+            >
+              <n.icon className="size-4 shrink-0" />
+              {!collapsed && <span className="flex-1 truncate">{n.label}</span>}
+              {!collapsed && showPro && <Badge variant="pro">PRO</Badge>}
+            </a>
+          );
+          return collapsed ? <SideTip key={n.id} show text={n.label}>{link}</SideTip> : link;
+        })}
+      </nav>
+      <div className="space-y-0.5 border-t border-solid border-sidebar-border p-2.5 text-xs">
+        <a
+          href={pageUrl(data.pages.find((p) => p.route === 'hub')?.slug, data.pages.some((p) => p.route === 'hub') ? 'hub' : 'dashboard')}
+          onClick={(e) => { e.preventDefault(); membership(); }}
+          aria-label={__('Membership', 'rankcraft-seo')}
+          aria-current={route === 'hub' || virtual?.item.id === 'membership' ? 'page' : undefined}
+          data-testid="sidebar-membership"
+          className={cn('flex h-9 items-center gap-3 rounded-md hover:bg-sidebar-accent/60 hover:text-white', collapsed ? 'justify-center' : 'px-2.5')}
+        >
+          <ShieldCheck className={cn('size-4 shrink-0', pro?.active && 'text-white')} />
+          {!collapsed && <span className="flex-1 truncate">{pro?.active ? <span className="font-medium text-white">{status}</span> : status}</span>}
+          {!collapsed && <span>v{data.version}</span>}
+        </a>
+        <button type="button" onClick={toggle} aria-label={collapsed ? __('Expand sidebar', 'rankcraft-seo') : __('Collapse sidebar', 'rankcraft-seo')} data-testid="sidebar-toggle" className={cn('hidden h-9 w-full items-center gap-3 rounded-md hover:bg-sidebar-accent/60 hover:text-white lg:flex', collapsed ? 'justify-center' : 'px-2.5')}>
+          <PanelLeft className="size-4 shrink-0" />{!collapsed && __('Collapse', 'rankcraft-seo')}
+        </button>
+      </div>
     </aside>
   );
 }
@@ -272,21 +265,18 @@ function GlobalSearch() {
   };
   return (
     <>
-      <button type="button" onClick={() => setOpen(true)} className="hidden h-9 w-60 items-center gap-2 rounded-md border border-solid border-neutral-200 bg-white px-3 text-left text-[13px] text-neutral-500 transition-colors hover:bg-neutral-50 md:flex">
-        <Search className="size-4" aria-hidden />
-        <span className="flex-1">{__('Search…', 'rankcraft-seo')}</span>
-        <Kbd>/</Kbd>
-      </button>
-      <Button variant="ghost" size="icon" className="md:hidden" onClick={() => setOpen(true)} aria-label={__('Search', 'rankcraft-seo')}><Search /></Button>
+      <HeaderTip text={__('Search (/)', 'rankcraft-seo')}>
+        <Button variant="ghost" size="icon" onClick={() => setOpen(true)} aria-label={__('Search', 'rankcraft-seo')} data-testid="header-search"><Search /></Button>
+      </HeaderTip>
       <Dialog open={open} onOpenChange={setOpen}>
-        <DialogContent hideClose className="top-[18%] max-w-[560px] translate-y-0 gap-0 overflow-hidden p-0 data-[state=open]:animate-nx-fade">
+        <DialogContent hideClose className="top-[18%] max-w-[560px] translate-y-0 gap-0 overflow-hidden p-0">
           <DialogTitle className="sr-only">{__('Search RankCraft SEO', 'rankcraft-seo')}</DialogTitle>
-          <div className="flex items-center gap-2 border-b border-neutral-200 px-3">
-            <Search className="size-4 shrink-0 text-neutral-400" aria-hidden />
+          <div className="flex items-center gap-2 border-b border-border px-3">
+            <Search className="size-4 shrink-0 text-muted-foreground" aria-hidden />
             <Input
               autoFocus
               value={q}
-              className="h-12 border-0 px-1 shadow-none focus:ring-0"
+              className="h-12 border-0 px-1 shadow-none focus-visible:outline-none"
               placeholder={__('Search pages and settings…', 'rankcraft-seo')}
               onChange={(e) => { setQ(e.target.value); setActive(0); }}
               onKeyDown={(e) => {
@@ -297,13 +287,13 @@ function GlobalSearch() {
               aria-label={__('Search', 'rankcraft-seo')}
             />
           </div>
-          <ul className="max-h-80 overflow-y-auto p-1.5" role="listbox">
-            {results.length === 0 && <li className="px-3 py-8 text-center text-sm text-neutral-500">{__('No matches.', 'rankcraft-seo')}</li>}
+          <ul className="max-h-80 overflow-y-auto p-1" role="listbox">
+            {results.length === 0 && <li className="px-3 py-8 text-center text-sm text-muted-foreground">{__('No matches.', 'rankcraft-seo')}</li>}
             {results.map((r, i) => (
               <li key={r.label + r.route} role="option" aria-selected={i === active}>
-                <button type="button" onMouseEnter={() => setActive(i)} onClick={() => go(r.route)} className={cn('flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-[13px]', i === active ? 'bg-neutral-100 text-neutral-900' : 'text-neutral-700')}>
+                <button type="button" onMouseEnter={() => setActive(i)} onClick={() => go(r.route)} className={cn('flex w-full items-center justify-between rounded px-2 py-1.5 text-left text-sm', i === active && 'bg-accent')}>
                   <span>{r.label}</span>
-                  <span className="text-xs text-neutral-400">{r.hint}</span>
+                  <span className="text-xs text-muted-foreground">{r.hint}</span>
                 </button>
               </li>
             ))}
@@ -314,148 +304,200 @@ function GlobalSearch() {
   );
 }
 
+
 function Notifications() {
   const { navigate, data } = useApp();
   const [issues, setIssues] = useState<Issue[] | null>(null);
-  const [open, setOpen] = useState(false);
   React.useEffect(() => {
     if (!data.canManage) return;
     api.get<{ issues: Issue[] }>('dashboard').then((d) => setIssues(d.issues)).catch(() => setIssues([]));
   }, [data.canManage]);
-  const important = (issues ?? []).filter((i) => i.severity !== 'info');
   if (!data.canManage) return null;
+  const list = issues ?? [];
+  const important = list.filter((i) => i.severity !== 'info');
   return (
-    <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger asChild>
-        <Button variant="ghost" size="icon" className="relative" aria-label={sprintf(/* translators: %d: count */ __('Notifications (%d)', 'rankcraft-seo'), important.length)}>
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="ghost" size="icon" aria-label={sprintf(/* translators: %d: count */ __('Notifications (%d)', 'rankcraft-seo'), important.length)} className="relative" data-testid="header-notifications">
           <Bell />
-          {important.length > 0 && <span className="absolute right-1.5 top-1.5 flex min-w-4 items-center justify-center rounded-full bg-black px-1 text-[10px] font-semibold leading-4 text-white">{important.length}</span>}
+          {important.length > 0 && <span className="absolute right-2 top-2 size-2 rounded-full bg-red-600 ring-2 ring-background" />}
         </Button>
-      </PopoverTrigger>
-      <PopoverContent className="w-96 p-0">
-        <div className="border-b border-neutral-200 px-4 py-3"><p className="text-sm font-semibold">{__('Notifications', 'rankcraft-seo')}</p></div>
-        <ul className="max-h-96 divide-y divide-neutral-100 overflow-y-auto">
-          {issues === null && <li className="px-4 py-6 text-center text-sm text-neutral-500">{__('Loading…', 'rankcraft-seo')}</li>}
-          {issues?.length === 0 && <li className="px-4 py-6 text-center text-sm text-neutral-500">{__('All clear. No issues found.', 'rankcraft-seo')}</li>}
-          {issues?.map((i) => {
-            const IssueIcon = i.severity === 'critical' ? XCircle : i.severity === 'warning' ? AlertTriangle : Info;
-            return (
-              <li key={i.title}>
-                <button type="button" className="flex w-full items-start gap-3 px-4 py-3 text-left hover:bg-neutral-50" onClick={() => { setOpen(false); if (i.route) navigate(i.route); else if (i.link) window.location.href = i.link; }}>
-                  <IssueIcon className={cn('mt-0.5 size-4 shrink-0', i.severity === 'critical' ? 'text-neutral-900' : 'text-neutral-400')} />
-                  <span className="min-w-0"><span className="block text-[13px] font-medium text-neutral-900">{i.title}</span><span className="block text-xs leading-5 text-neutral-500">{i.description}</span></span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </PopoverContent>
-    </Popover>
-  );
-}
-
-function HelpMenu() {
-  const { data, navigate } = useApp();
-  return (
-    <DropdownMenu>
-      <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon" aria-label={__('Help', 'rankcraft-seo')}><CircleHelp /></Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent>
-        <DropdownMenuItem onSelect={() => window.open(data.helpUrl, '_blank', 'noopener')}><BookOpen />{__('Support forum', 'rankcraft-seo')}</DropdownMenuItem>
-        <DropdownMenuItem onSelect={() => navigate('settings?tab=breadcrumbs')}><Info />{__('Breadcrumbs usage', 'rankcraft-seo')}</DropdownMenuItem>
-        {data.pages.some((p) => p.route === 'wizard') && <DropdownMenuItem onSelect={() => navigate('wizard')}><ListChecks />{__('Setup wizard', 'rankcraft-seo')}</DropdownMenuItem>}
-        <DropdownMenuSeparator />
-        <DropdownMenuLabel>{sprintf(/* translators: %s: version */ __('Version %s', 'rankcraft-seo'), data.version)}</DropdownMenuLabel>
+      <DropdownMenuContent className="w-80">
+        <DropdownMenuLabel>{__('Notifications', 'rankcraft-seo')}</DropdownMenuLabel>
+        {issues === null && <p className="px-2 pb-3 pt-1 text-sm">{__('Loading…', 'rankcraft-seo')}</p>}
+        {issues !== null && list.length === 0 && <p className="px-2 pb-3 pt-1 text-sm">{__('Nothing needs your attention.', 'rankcraft-seo')}</p>}
+        {list.map((n) => (
+          <DropdownMenuItem key={n.title} className="items-start" onSelect={() => { if (n.route) navigate(n.route); else if (n.link) window.location.href = n.link; }}>
+            <span className={cn('mt-1.5 size-2 shrink-0 rounded-full', { info: 'bg-zinc-400', warning: 'bg-amber-500', critical: 'bg-red-600' }[n.severity] ?? 'bg-zinc-400')} />
+            <span className="text-[13px] leading-snug">{n.title}</span>
+          </DropdownMenuItem>
+        ))}
       </DropdownMenuContent>
     </DropdownMenu>
   );
 }
 
-function AccountMenu() {
+/** Membership action (PixelCraft): the plan when Pro is active, otherwise how to unlock it. */
+function MembershipButton() {
   const { data, navigate } = useApp();
-  return (
-    <DropdownMenu>
-      <DropdownMenuTrigger asChild>
-        <button type="button" className="flex h-9 items-center gap-2 rounded-md pl-1 pr-1.5 transition-colors hover:bg-neutral-100" aria-label={__('Account menu', 'rankcraft-seo')}>
-          <img src={data.user.avatar} alt="" className="size-7 rounded-full grayscale" />
-          <span className="hidden max-w-[120px] truncate text-[13px] font-medium text-neutral-700 xl:inline">{data.user.name}</span>
-          <ChevronDown className="size-3.5 text-neutral-400" aria-hidden />
-        </button>
-      </DropdownMenuTrigger>
-      <DropdownMenuContent>
-        <DropdownMenuLabel>{data.user.name}</DropdownMenuLabel>
-        <DropdownMenuItem onSelect={() => (window.location.href = data.user.profile)}><User />{__('Your profile', 'rankcraft-seo')}</DropdownMenuItem>
-        {data.proInstalled && <DropdownMenuItem onSelect={() => navigate('hub')}><Link2 />{__('NextPress Hub connection', 'rankcraft-seo')}</DropdownMenuItem>}
-        <DropdownMenuSeparator />
-        <DropdownMenuItem onSelect={() => window.open(data.homeUrl, '_blank', 'noopener')}><ExternalLink />{__('Visit site', 'rankcraft-seo')}</DropdownMenuItem>
-      </DropdownMenuContent>
-    </DropdownMenu>
-  );
+  const { setVirtual } = React.useContext(VirtualContext);
+  const pro = data.pro;
+  const open = () => { if (data.pages.some((p) => p.route === 'hub')) { setVirtual(null); navigate('hub'); } else setVirtual({ item: MEMBERSHIP }); };
+  if (pro?.active) return <Button variant="outline" size="sm" className="ml-2" onClick={open} data-testid="header-membership"><ShieldCheck /><span className="max-sm:sr-only">{pro.plan || __('Pro', 'rankcraft-seo')}</span></Button>;
+  return <Button size="sm" className="ml-2" onClick={open} data-testid="header-membership"><Sparkles /><span className="max-sm:sr-only">{data.proInstalled ? __('Unlock Pro', 'rankcraft-seo') : __('Get Pro', 'rankcraft-seo')}</span></Button>;
 }
 
-function Breadcrumb() {
+/** Title of the current screen: the section, or "Section / Page" for a section's other pages. */
+function useTitle(): { title: string; parent?: { label: string; go: () => void } } {
   const { data, route, params, navigate } = useApp();
+  const { virtual } = React.useContext(VirtualContext);
+  const items = useNav();
+  if (virtual) return { title: virtual.item.label };
+  const item = activeItem(items, route, params);
   const page = data.pages.find((p) => p.route === route);
-  const tab = route === 'redirections' && params.get('tab') === '404' ? __('404 Monitor', 'rankcraft-seo') : null;
-  const current = tab ?? page?.label ?? __('Dashboard', 'rankcraft-seo');
-  return (
-    <nav aria-label={__('Breadcrumb', 'rankcraft-seo')} className="min-w-0">
-      <ol className="flex min-w-0 items-center gap-1.5 text-[13px]">
-        <li className="hidden shrink-0 sm:block"><button type="button" onClick={() => navigate('dashboard')} className="text-neutral-500 hover:text-neutral-900">RankCraft SEO</button></li>
-        {route !== 'dashboard' && tab && page && (
-          <>
-            <li className="hidden sm:block" aria-hidden><ChevronRight className="size-3.5 text-neutral-300" /></li>
-            <li className="hidden shrink-0 sm:block"><button type="button" onClick={() => navigate(route)} className="text-neutral-500 hover:text-neutral-900">{page.label}</button></li>
-          </>
-        )}
-        <li className="hidden sm:block" aria-hidden><ChevronRight className="size-3.5 text-neutral-300" /></li>
-        <li className="min-w-0 truncate font-medium text-neutral-900" aria-current="page">{current}</li>
-      </ol>
-    </nav>
-  );
+  if (route === 'hub') return { title: MEMBERSHIP.label };
+  if (!item) return { title: page?.label ?? 'RankCraft SEO' };
+  if (item.available[0] === route || item.tab) return { title: item.label };
+  return { title: page?.label ?? item.label, parent: { label: item.label, go: () => navigate(item.available[0]) } };
 }
 
-export function AppHeader() {
-  const [menu, setMenu] = useState(false);
+function Header({ openMenu }: { openMenu: () => void }) {
+  const { data } = useApp();
+  const { title, parent } = useTitle();
+  React.useEffect(() => { document.title = document.title.replace(/^[^‹]*‹/, `${title} ‹`); }, [title]);
   return (
-    <header className="sticky top-8 z-[50] flex h-14 shrink-0 items-center gap-3 border-b border-neutral-200 bg-white px-4 sm:px-6 max-[782px]:top-[46px] max-[600px]:top-0">
-      <Sheet open={menu} onOpenChange={setMenu}>
-        <Button variant="ghost" size="icon" className="-ml-2 xl:hidden" onClick={() => setMenu(true)} aria-label={__('Open navigation', 'rankcraft-seo')}><Menu /></Button>
-        <SheetContent aria-describedby={undefined}>
-          <SheetTitle className="sr-only">{__('Navigation', 'rankcraft-seo')}</SheetTitle>
-          <div className="flex h-14 shrink-0 items-center border-b border-neutral-200 px-5"><Brand /></div>
-          <div className="nx-scroll min-h-0 flex-1 overflow-y-auto"><SidebarNav onNavigate={() => setMenu(false)} /></div>
-          <SidebarFooter />
-        </SheetContent>
-      </Sheet>
-      <div className="flex min-w-0 flex-1 items-center gap-3">
-        <span className="xl:hidden"><RankCraftMark className="size-6" /></span>
-        <Breadcrumb />
+    <header className="sticky top-[var(--nx-bar)] z-30 flex h-14 items-center justify-between gap-3 border-b border-solid border-border bg-background px-4 max-[600px]:top-0 sm:px-6" data-testid="app-header">
+      <div className="flex min-w-0 items-center gap-2">
+        <Button variant="ghost" size="icon-sm" className="-ml-2 lg:hidden" aria-label={__('Open menu', 'rankcraft-seo')} onClick={openMenu}><MenuIcon /></Button>
+        {parent && <><button type="button" onClick={parent.go} className="shrink-0 text-sm text-muted-foreground hover:text-foreground">{parent.label}</button><span className="text-muted-foreground">/</span></>}
+        <h1 className="truncate text-base font-semibold tracking-tight" data-testid="page-title">{title}</h1>
       </div>
-      <div className="flex shrink-0 items-center gap-1">
+      <div className="flex items-center gap-1">
         <GlobalSearch />
         <Notifications />
-        <HelpMenu />
-        <span className="mx-1 hidden h-5 w-px bg-neutral-200 sm:block" aria-hidden />
-        <span className="hidden sm:inline-flex"><PlanBadge /></span>
-        <AccountMenu />
+        <HeaderTip text={__('Documentation', 'rankcraft-seo')}><Button variant="ghost" size="icon" asChild><a href={data.helpUrl} target="_blank" rel="noreferrer" aria-label={__('Documentation', 'rankcraft-seo')}><BookOpen /></a></Button></HeaderTip>
+        <MembershipButton />
       </div>
     </header>
   );
 }
 
-/* ------------------------------------------------------------------ Save bar */
-export function SaveBar({ dirty, saving, onSave, onReset }: { dirty: boolean; saving: boolean; onSave: () => void; onReset: () => void }) {
+/** A section's pages as tabs (PixelCraft tab style), e.g. XML Sitemap: Sitemap, News, Video, Podcast. */
+function useSectionLinks(): { before: SectionLink[]; after: SectionLink[] } {
+  const { data, route, params, navigate } = useApp();
+  const items = useNav();
+  return useMemo(() => {
+    const item = activeItem(items, route, params);
+    if (!item || item.tab || item.available.length < 2) return { before: [], after: [] };
+    const i = item.available.indexOf(route);
+    const link = (r: string): SectionLink => {
+      const page = data.pages.find((p) => p.route === r);
+      return { route: r, label: TAB_LABEL[r] ?? page?.label ?? r, href: pageUrl(page?.slug, r), go: () => navigate(r) };
+    };
+    return { before: item.available.slice(0, i).map(link), after: item.available.slice(i + 1).map(link) };
+  }, [items, route, params, data.pages, navigate]);
+}
+
+function SectionTabs({ hidden }: { hidden: boolean }) {
+  const { data, route, params, navigate } = useApp();
+  const { virtual } = React.useContext(VirtualContext);
+  const items = useNav();
+  const item = virtual ? null : activeItem(items, route, params);
+  if (hidden || !item || item.tab || item.available.length < 2) return null;
   return (
-    <div className="sticky bottom-0 z-40 -mx-4 mt-6 flex flex-wrap items-center justify-end gap-2 border-t border-neutral-200 bg-white px-4 py-3 sm:-mx-6 sm:px-6 xl:-mx-8 xl:px-8">
-      {dirty && <span className="mr-auto flex items-center gap-2 text-[13px] text-neutral-600"><span className="size-1.5 rounded-full bg-black" aria-hidden />{__('You have unsaved changes.', 'rankcraft-seo')}</span>}
-      <Button variant="outline" onClick={onReset} disabled={!dirty || saving}>{__('Discard', 'rankcraft-seo')}</Button>
-      <Button onClick={onSave} loading={saving} disabled={!dirty}>{__('Save changes', 'rankcraft-seo')}</Button>
-    </div>
+    <nav aria-label={item.label} className="nx-tabs -mx-4 mb-6 flex gap-5 overflow-x-auto border-b border-solid border-border px-4 sm:mx-0 sm:px-0" data-testid="section-tabs">
+      {item.available.map((r) => {
+        const page = data.pages.find((p) => p.route === r);
+        const on = r === route;
+        return (
+          <a
+            key={r}
+            href={pageUrl(page?.slug, r)}
+            onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); navigate(r); }}
+            aria-current={on ? 'page' : undefined}
+            className={cn('-mb-px inline-flex items-center gap-1.5 whitespace-nowrap border-0 border-b-2 border-solid py-2.5 text-sm font-medium transition-colors', on ? 'border-primary text-foreground' : 'border-transparent text-muted-foreground hover:text-foreground')}
+          >
+            {TAB_LABEL[r] ?? page?.label ?? r}
+          </a>
+        );
+      })}
+    </nav>
   );
 }
 
+/** Screens for sections with no page on this site. */
+function VirtualView({ item }: { item: NavItem }) {
+  const { navigate, data } = useApp();
+  const { setVirtual } = React.useContext(VirtualContext);
+  if (item.id === 'membership') return <MembershipFree />;
+  if (item.id === 'local') {
+    return (
+      <div className="max-w-3xl space-y-6">
+        <Card>
+          <NpEmptyState
+            icon={<MapPin />}
+            title={__('Local SEO is switched off', 'rankcraft-seo')}
+            description={__('Turn on the Local SEO module to add your business details, opening hours and LocalBusiness schema.', 'rankcraft-seo')}
+            action={data.canManage ? <Button size="sm" onClick={() => { setVirtual(null); navigate('modules'); }}>{__('Open SEO Plugins', 'rankcraft-seo')}<ArrowRight /></Button> : undefined}
+          />
+        </Card>
+      </div>
+    );
+  }
+  return <ProLock feature={item.id} title={item.label} description={item.description ?? ''} benefits={[]} icon={<item.icon />} />;
+}
 
+/** Application frame shared by every RankCraft SEO and RankCraft SEO Pro screen (PixelCraft AppLayout). */
+export function AppLayout({ children }: { children: React.ReactNode }) {
+  const [collapsed, setCollapsed] = useState(storedCollapsed);
+  const [mobile, setMobile] = useState(false);
+  const [virtual, setVirtual] = useState<Virtual>(null);
+  // The route whose page merged the section's pages into its own tab row (so the layout hides its row there).
+  const [claimed, setClaimed] = useState<string | null>(null);
+  const { params, route } = useApp();
+  React.useLayoutEffect(() => { setVirtual(null); setMobile(false); }, [params]);
+  const links = useSectionLinks();
+  const section = useMemo(() => ({ ...links, claim: () => setClaimed(route) }), [links, route]);
+  const merged = claimed === route;
+  const toggle = () => {
+    setCollapsed(!collapsed);
+    try { window.localStorage.setItem(SIDEBAR_KEY, collapsed ? '0' : '1'); } catch { /* private mode */ }
+  };
+  const ctx = useMemo(() => ({ virtual, setVirtual }), [virtual]);
+  return (
+    <TooltipPrimitive.Provider delayDuration={200}>
+      <VirtualContext.Provider value={ctx}>
+        <div className="nx-shell flex bg-canvas" data-testid="app-layout">
+          {mobile && <div className="fixed inset-0 z-[9990] bg-black/50 lg:hidden" onClick={() => setMobile(false)} aria-hidden />}
+          <Sidebar collapsed={collapsed && !mobile} mobile={mobile} close={() => setMobile(false)} toggle={toggle} />
+          <div className="min-w-0 flex-1">
+            <Header openMenu={() => setMobile(true)} />
+            <main className="mx-auto max-w-[1240px] p-4 sm:p-6">
+              {/* WordPress moves admin notices right after this marker. */}
+              <hr className="wp-header-end nx-notices-anchor" />
+              <SectionTabs hidden={merged} />
+              <SectionTabsContext.Provider value={section}>{virtual ? <VirtualView item={virtual.item} /> : children}</SectionTabsContext.Provider>
+            </main>
+          </div>
+        </div>
+      </VirtualContext.Provider>
+    </TooltipPrimitive.Provider>
+  );
+}
+
+/* ------------------------------------------------------------------ Save bar (PixelCraft) */
+export function SaveBar({ dirty, saving, onSave, onReset }: { dirty: boolean; saving: boolean; onSave: () => void; onReset: () => void }) {
+  if (!dirty && !saving) return null;
+  return (
+    <div className="nx-savebar sticky bottom-4 z-20 mt-4 flex items-center justify-between gap-4 rounded-lg border border-solid border-border bg-background py-2.5 pl-5 pr-2.5 shadow-lg" role="region" aria-label={__('Unsaved changes', 'rankcraft-seo')}>
+      <p className="text-sm">{__('You have unsaved changes', 'rankcraft-seo')}</p>
+      <div className="flex gap-2">
+        <Button variant="ghost" size="sm" onClick={onReset}>{__('Discard', 'rankcraft-seo')}</Button>
+        <Button size="sm" onClick={onSave} loading={saving}>{__('Save changes', 'rankcraft-seo')}</Button>
+      </div>
+    </div>
+  );
+}
 
 export { PRO_ROUTES };

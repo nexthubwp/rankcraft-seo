@@ -319,7 +319,7 @@ export default function ImportExport() {
     <div>
       <PageHeader icon={<ArrowDownToLine />} title={__('Import & Export', 'rankcraft-seo')} description={__('Migrate from Yoast SEO, Rank Math, All in One SEO or SEOPress (including redirects), and back up your RankCraft SEO data.', 'rankcraft-seo')} />
       <Tabs value={params.get('tab') ?? 'import'} onValueChange={(v) => setParam('tab', v)}>
-        <TabsList>
+        <TabsList section>
           <TabsTrigger value="import">{__('Import from other plugins', 'rankcraft-seo')}</TabsTrigger>
           <TabsTrigger value="export">{__('Export & backup', 'rankcraft-seo')}</TabsTrigger>
         </TabsList>

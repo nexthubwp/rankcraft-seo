@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import '@/styles/fonts.css';
 import '@/styles/base.css';
 import { api, configureApi } from '@/lib/api';
 import { Badge, Button, Field, Input, Select, Textarea } from '@/components/ui/primitives';

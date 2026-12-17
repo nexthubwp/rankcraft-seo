@@ -86,13 +86,13 @@ export function VariableInput({
 
 export function LengthMeter({ length, min, max }: { length: number; min: number; max: number }) {
   const tone = length === 0 ? 'none' : length < min ? 'ok' : length <= max ? 'good' : 'poor';
-  const color = { none: 'bg-gray-200', ok: 'bg-neutral-400', good: 'bg-black', poor: 'bg-neutral-900' }[tone];
+  const color = { none: 'bg-neutral-200', ok: 'bg-amber-500', good: 'bg-emerald-600', poor: 'bg-red-600' }[tone];
   return (
     <div className="flex items-center gap-2">
       <div className="h-1 flex-1 overflow-hidden rounded-full bg-gray-100">
         <div className={cn('h-full transition-all', color)} style={{ width: `${Math.min(100, (length / max) * 100)}%` }} />
       </div>
-      <span className={cn('text-[11px] tabular-nums', tone === 'poor' ? 'text-neutral-900' : 'text-gray-500')}>
+      <span className={cn('text-[11px] tabular-nums', tone === 'poor' ? 'font-medium text-red-700' : 'text-muted-foreground')}>
         {sprintf(/* translators: 1: length, 2: max */ __('%1$d / %2$d', 'rankcraft-seo'), length, max)}
       </span>
     </div>

@@ -4,7 +4,7 @@ import * as DropdownPrimitive from '@radix-ui/react-dropdown-menu';
 import * as PopoverPrimitive from '@radix-ui/react-popover';
 import * as TooltipPrimitive from '@radix-ui/react-tooltip';
 import * as TabsPrimitive from '@radix-ui/react-tabs';
-import { X } from 'lucide-react';
+import { ChevronDown, X } from 'lucide-react';
 import { __ } from '@wordpress/i18n';
 import { cn } from '@/lib/utils';
 
@@ -31,7 +31,7 @@ export const Dialog = DialogPrimitive.Root;
 export const DialogTrigger = DialogPrimitive.Trigger;
 export const DialogClose = DialogPrimitive.Close;
 export const DialogOverlay = React.forwardRef<React.ElementRef<typeof DialogPrimitive.Overlay>, React.ComponentPropsWithoutRef<typeof DialogPrimitive.Overlay>>(({ className, ...props }, ref) => (
-  <DialogPrimitive.Overlay ref={ref} className={cn('fixed inset-0 z-[100000] bg-black/40 data-[state=open]:animate-nx-fade', className)} {...props} />
+  <DialogPrimitive.Overlay ref={ref} className={cn('fixed inset-0 z-[100000] bg-black/50 data-[state=open]:animate-nx-fade', className)} {...props} />
 ));
 DialogOverlay.displayName = 'DialogOverlay';
 
@@ -42,15 +42,15 @@ export const DialogContent = React.forwardRef<React.ElementRef<typeof DialogPrim
       <DialogPrimitive.Content
         ref={ref}
         className={cn(
-          'fixed left-1/2 top-1/2 z-[100001] grid max-h-[90vh] w-[calc(100vw-32px)] -translate-x-1/2 -translate-y-1/2 gap-4 overflow-y-auto rounded-xl border border-neutral-200 bg-white p-6 shadow-[0_16px_48px_rgba(0,0,0,.12)] focus:outline-none data-[state=open]:animate-nx-zoom',
-          size === 'lg' ? 'max-w-[820px]' : 'max-w-[520px]',
+          'fixed left-1/2 top-1/2 z-[100001] grid max-h-[85vh] w-[calc(100vw-2rem)] -translate-x-1/2 -translate-y-1/2 gap-3 overflow-y-auto rounded-lg border border-solid border-border bg-background p-5 shadow-xl focus:outline-none',
+          size === 'lg' ? 'max-w-3xl' : 'max-w-md',
           className
         )}
         {...props}
       >
         {children}
         {!hideClose && (
-          <DialogPrimitive.Close className="absolute right-4 top-4 inline-flex size-8 items-center justify-center rounded-md text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900" aria-label={__('Close', 'rankcraft-seo')}>
+          <DialogPrimitive.Close className="absolute right-3 top-4 inline-flex size-8 items-center justify-center rounded-md transition-colors hover:bg-accent" aria-label={__('Close', 'rankcraft-seo')}>
             <X className="size-4" aria-hidden />
           </DialogPrimitive.Close>
         )}
@@ -59,14 +59,14 @@ export const DialogContent = React.forwardRef<React.ElementRef<typeof DialogPrim
   )
 );
 DialogContent.displayName = 'DialogContent';
-export const DialogHeader = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => <div className={cn('flex flex-col gap-1.5 pr-8', className)} {...props} />;
-export const DialogFooter = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => <div className={cn('flex flex-col-reverse gap-2 pt-2 sm:flex-row sm:justify-end', className)} {...props} />;
+export const DialogHeader = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => <div className={cn('flex flex-col pr-8', className)} {...props} />;
+export const DialogFooter = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => <div className={cn('-mx-5 -mb-5 mt-2 flex flex-wrap justify-end gap-2 border-t border-border p-4', className)} {...props} />;
 export const DialogTitle = React.forwardRef<React.ElementRef<typeof DialogPrimitive.Title>, React.ComponentPropsWithoutRef<typeof DialogPrimitive.Title>>(({ className, ...props }, ref) => (
-  <DialogPrimitive.Title ref={ref} className={cn('pr-8 text-lg font-semibold leading-7 tracking-[-0.01em] text-neutral-900', className)} {...props} />
+  <DialogPrimitive.Title ref={ref} className={cn('pr-8 text-base font-semibold tracking-tight', className)} {...props} />
 ));
 DialogTitle.displayName = 'DialogTitle';
 export const DialogDescription = React.forwardRef<React.ElementRef<typeof DialogPrimitive.Description>, React.ComponentPropsWithoutRef<typeof DialogPrimitive.Description>>(({ className, ...props }, ref) => (
-  <DialogPrimitive.Description ref={ref} className={cn('text-sm leading-6 text-neutral-500', className)} {...props} />
+  <DialogPrimitive.Description ref={ref} className={cn('mt-1 text-[13px] text-muted-foreground', className)} {...props} />
 ));
 DialogDescription.displayName = 'DialogDescription';
 
@@ -92,17 +92,17 @@ export const DropdownMenu = DropdownPrimitive.Root;
 export const DropdownMenuTrigger = DropdownPrimitive.Trigger;
 export const DropdownMenuContent = React.forwardRef<React.ElementRef<typeof DropdownPrimitive.Content>, React.ComponentPropsWithoutRef<typeof DropdownPrimitive.Content>>(({ className, align = 'end', sideOffset = 6, ...props }, ref) => (
   <DropdownPrimitive.Portal container={portalContainer()}>
-    <DropdownPrimitive.Content ref={ref} align={align} sideOffset={sideOffset} className={cn('z-[100002] min-w-[200px] overflow-hidden rounded-lg border border-neutral-200 bg-white p-1 text-neutral-900 shadow-[0_8px_24px_rgba(0,0,0,.08)] data-[state=open]:animate-nx-in', className)} {...props} />
+    <DropdownPrimitive.Content ref={ref} align={align} sideOffset={sideOffset} className={cn('z-[100002] min-w-44 overflow-hidden rounded-md border border-solid border-border bg-background p-1 text-foreground shadow-lg', className)} {...props} />
   </DropdownPrimitive.Portal>
 ));
 DropdownMenuContent.displayName = 'DropdownMenuContent';
 export const DropdownMenuItem = React.forwardRef<React.ElementRef<typeof DropdownPrimitive.Item>, React.ComponentPropsWithoutRef<typeof DropdownPrimitive.Item>>(({ className, ...props }, ref) => (
-  <DropdownPrimitive.Item ref={ref} className={cn('relative flex cursor-pointer select-none items-center gap-2 rounded-md px-2 py-1.5 text-[13px] leading-5 outline-none transition-colors data-[disabled]:pointer-events-none data-[highlighted]:bg-neutral-100 data-[disabled]:opacity-50 [&_svg]:size-4 [&_svg]:shrink-0 [&_svg]:text-neutral-500', className)} {...props} />
+  <DropdownPrimitive.Item ref={ref} className={cn('relative flex cursor-pointer select-none items-center gap-2 rounded px-2 py-1.5 text-sm outline-none data-[disabled]:pointer-events-none data-[highlighted]:bg-accent data-[disabled]:opacity-50 [&_svg]:size-4 [&_svg]:shrink-0', className)} {...props} />
 ));
 DropdownMenuItem.displayName = 'DropdownMenuItem';
-export const DropdownMenuSeparator = () => <DropdownPrimitive.Separator className="-mx-1 my-1 h-px bg-neutral-200" />;
+export const DropdownMenuSeparator = () => <DropdownPrimitive.Separator className="my-1 h-px bg-border" />;
 export const DropdownMenuLabel = React.forwardRef<React.ElementRef<typeof DropdownPrimitive.Label>, React.ComponentPropsWithoutRef<typeof DropdownPrimitive.Label>>(({ className, ...props }, ref) => (
-  <DropdownPrimitive.Label ref={ref} className={cn('px-2 py-1.5 text-xs font-medium text-neutral-500', className)} {...props} />
+  <DropdownPrimitive.Label ref={ref} className={cn('px-2 py-1.5 text-xs text-muted-foreground', className)} {...props} />
 ));
 DropdownMenuLabel.displayName = 'DropdownMenuLabel';
 
@@ -111,7 +111,7 @@ export const Popover = PopoverPrimitive.Root;
 export const PopoverTrigger = PopoverPrimitive.Trigger;
 export const PopoverContent = React.forwardRef<React.ElementRef<typeof PopoverPrimitive.Content>, React.ComponentPropsWithoutRef<typeof PopoverPrimitive.Content>>(({ className, align = 'end', sideOffset = 6, ...props }, ref) => (
   <PopoverPrimitive.Portal container={portalContainer()}>
-    <PopoverPrimitive.Content ref={ref} align={align} sideOffset={sideOffset} className={cn('z-[100002] w-80 max-w-[calc(100vw-24px)] rounded-lg border border-neutral-200 bg-white text-neutral-900 shadow-[0_8px_24px_rgba(0,0,0,.08)] outline-none data-[state=open]:animate-nx-in', className)} {...props} />
+    <PopoverPrimitive.Content ref={ref} align={align} sideOffset={sideOffset} className={cn('z-[100002] w-80 max-w-[calc(100vw-24px)] rounded-md border border-solid border-border bg-background text-foreground shadow-lg outline-none', className)} {...props} />
   </PopoverPrimitive.Portal>
 ));
 PopoverContent.displayName = 'PopoverContent';
@@ -126,7 +126,7 @@ export function Tooltip({ content, children, side = 'top', className }: { conten
           <span className={cn('inline-flex', className)} tabIndex={0}>{children}</span>
         </TooltipPrimitive.Trigger>
         <TooltipPrimitive.Portal container={portalContainer()}>
-          <TooltipPrimitive.Content side={side} sideOffset={6} className="z-[100003] max-w-[280px] rounded-md bg-neutral-900 px-2.5 py-1.5 text-xs leading-5 text-white data-[state=delayed-open]:animate-nx-fade">
+          <TooltipPrimitive.Content side={side} sideOffset={6} className="z-[100003] max-w-64 rounded-md bg-primary px-2.5 py-1.5 text-xs text-primary-foreground shadow-lg">
             {content}
           </TooltipPrimitive.Content>
         </TooltipPrimitive.Portal>
@@ -137,19 +137,50 @@ export function Tooltip({ content, children, side = 'top', className }: { conten
 
 /* ---------------------------------------------------------------- Tabs (underline style) */
 export const Tabs = TabsPrimitive.Root;
-export const TabsList = React.forwardRef<React.ElementRef<typeof TabsPrimitive.List>, React.ComponentPropsWithoutRef<typeof TabsPrimitive.List>>(({ className, ...props }, ref) => (
-  <TabsPrimitive.List ref={ref} className={cn('nx-scroll flex w-full max-w-full items-center gap-1 overflow-x-auto overflow-y-hidden border-b border-neutral-200', className)} {...props} />
-));
+/**
+ * A section's other pages, provided by the app layout. A page's main TabsList with `section` shows them in
+ * the same row (PixelCraft has one tab row per screen), and the layout then hides its own section row.
+ */
+export interface SectionLink { route: string; label: string; href: string; go: () => void }
+export const SectionTabsContext = React.createContext<{ before: SectionLink[]; after: SectionLink[]; claim: () => void } | null>(null);
+const triggerClass = '-mb-px inline-flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap border-0 border-b-2 border-solid border-transparent bg-transparent py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground disabled:opacity-50 data-[state=active]:border-primary data-[state=active]:text-foreground [&_svg]:size-4';
+function SectionLinkItem({ l }: { l: SectionLink }) {
+  return <a href={l.href} className={triggerClass} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); l.go(); }}>{l.label}</a>;
+}
+export const TabsList = React.forwardRef<React.ElementRef<typeof TabsPrimitive.List>, React.ComponentPropsWithoutRef<typeof TabsPrimitive.List> & { section?: boolean }>(({ className, section, children, ...props }, ref) => {
+  const ctx = React.useContext(SectionTabsContext);
+  const merge = section && ctx && ctx.before.length + ctx.after.length > 0;
+  React.useLayoutEffect(() => { if (merge) ctx.claim(); }, [merge, ctx]);
+  // A long row (Settings) keeps the section's other pages in one "More" menu instead of overflowing.
+  const crowded = merge && React.Children.count(children) + ctx.before.length + ctx.after.length > 9;
+  return (
+    <TabsPrimitive.List ref={ref} className={cn('nx-tabs -mx-4 flex max-w-none items-center gap-5 overflow-x-auto overflow-y-hidden border-b border-solid border-border px-4 sm:mx-0 sm:max-w-full sm:px-0', className)} {...props}>
+      {merge && ctx.before.map((l) => <SectionLinkItem key={l.route} l={l} />)}
+      {children}
+      {merge && !crowded && ctx.after.map((l) => <SectionLinkItem key={l.route} l={l} />)}
+      {crowded && ctx.after.length > 0 && (
+        <DropdownPrimitive.Root>
+          <DropdownPrimitive.Trigger className={cn(triggerClass, 'data-[state=open]:text-foreground')} data-testid="section-more">
+            {__('More', 'rankcraft-seo')}<ChevronDown className="!size-3.5" aria-hidden />
+          </DropdownPrimitive.Trigger>
+          <DropdownMenuContent align="end">
+            {ctx.after.map((l) => <DropdownMenuItem key={l.route} onSelect={() => l.go()}>{l.label}</DropdownMenuItem>)}
+          </DropdownMenuContent>
+        </DropdownPrimitive.Root>
+      )}
+    </TabsPrimitive.List>
+  );
+});
 TabsList.displayName = 'TabsList';
 export const TabsTrigger = React.forwardRef<React.ElementRef<typeof TabsPrimitive.Trigger>, React.ComponentPropsWithoutRef<typeof TabsPrimitive.Trigger>>(({ className, ...props }, ref) => (
   <TabsPrimitive.Trigger
     ref={ref}
-    className={cn('-mb-px inline-flex h-10 shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap border-0 border-b-2 border-solid border-transparent bg-transparent px-3 text-[13px] font-medium text-neutral-500 transition-colors hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-neutral-900 disabled:opacity-50 data-[state=active]:border-black data-[state=active]:text-neutral-900 [&_svg]:size-4', className)}
+    className={cn(triggerClass, className)}
     {...props}
   />
 ));
 TabsTrigger.displayName = 'TabsTrigger';
 export const TabsContent = React.forwardRef<React.ElementRef<typeof TabsPrimitive.Content>, React.ComponentPropsWithoutRef<typeof TabsPrimitive.Content>>(({ className, ...props }, ref) => (
-  <TabsPrimitive.Content ref={ref} className={cn('pt-6 focus-visible:outline-none data-[state=inactive]:hidden', className)} {...props} />
+  <TabsPrimitive.Content ref={ref} className={cn('mt-6 focus-visible:outline-none data-[state=inactive]:hidden', className)} {...props} />
 ));
 TabsContent.displayName = 'TabsContent';

@@ -11,9 +11,10 @@ import { cn } from '@/lib/utils';
 import { Button, buttonVariants } from '../ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '../ui/card';
 import { Badge } from '../ui/badge';
-import { Input, Label, NativeSelect, Textarea } from '../ui/input';
+import { Input, Label, Textarea } from '../ui/input';
 import { Checkbox, RadioGroup, RadioGroupItem, Switch } from '../ui/controls';
 import { Kbd, Progress, Skeleton, Table } from '../ui/data';
+import { Select } from '../ui/select';
 import { Tooltip } from '../ui/overlay';
 
 /* ================================================================ Button */
@@ -57,7 +58,7 @@ export function NpProBadge({ className }: { className?: string }) {
 /* ================================================================ Form controls */
 export const NpInput = Input;
 export const NpTextarea = Textarea;
-export const NpSelect = NativeSelect;
+export const NpSelect = Select;
 export const NpLabel = Label;
 
 /** Form field: label (+ optional aside), control, error, help text. */
@@ -69,8 +70,8 @@ export function NpField({ label, htmlFor, help, children, className, aside, erro
         {aside}
       </div>
       {children}
-      {error && <p className="text-[13px] font-medium leading-5 text-neutral-900" role="alert">{error}</p>}
-      {help && <p className="text-[13px] leading-5 text-neutral-500">{help}</p>}
+      {error && <p className="text-[13px] font-medium leading-5 text-red-700" role="alert">{error}</p>}
+      {help && <p className="text-[13px] text-muted-foreground">{help}</p>}
     </div>
   );
 }
@@ -104,18 +105,18 @@ export function NpToggle({ checked, onCheckedChange, id, disabled, className, ..
   return <Switch id={id} checked={!!checked} disabled={disabled} onCheckedChange={(c) => onCheckedChange?.(c)} className={className} aria-label={rest['aria-label']} aria-describedby={rest['aria-describedby']} />;
 }
 
-/** Setting row: label and description on the left, switch on the right. */
+/** PixelCraft SwitchRow: label and help on the left, switch on the right, a rule below (edge to edge inside a card). */
 export function NpToggleRow({ id, label, help, checked, onChange, disabled, badge }: { id: string; label: React.ReactNode; help?: React.ReactNode; checked: boolean; onChange: (v: boolean) => void; disabled?: boolean; badge?: React.ReactNode }) {
   return (
-    <div className="nx-toggle-row flex items-start justify-between gap-6 border-b border-neutral-100 py-3.5 first:pt-0 last:border-b-0 last:pb-0">
+    <div className="nx-toggle-row flex items-center justify-between gap-8 border-b border-border py-4 last:border-b-0">
       <div className="min-w-0">
-        <label htmlFor={id} id={`${id}--label`} className="flex cursor-pointer items-center gap-2 text-sm font-medium leading-5 text-neutral-900">
+        <label htmlFor={id} id={`${id}--label`} className="flex cursor-pointer items-center gap-2 text-sm font-medium">
           {label}
           {badge}
         </label>
-        {help && <p className="mt-0.5 text-[13px] leading-5 text-neutral-500" id={`${id}--description`}>{help}</p>}
+        {help && <div className="mt-0.5 max-w-prose text-[13px] text-muted-foreground" id={`${id}--description`}>{help}</div>}
       </div>
-      <NpToggle id={id} checked={checked} onCheckedChange={onChange} disabled={disabled} aria-describedby={help ? `${id}--description` : undefined} />
+      <NpToggle id={id} checked={checked} onCheckedChange={onChange} disabled={disabled} aria-label={typeof label === 'string' ? label : undefined} aria-describedby={help ? `${id}--description` : undefined} />
     </div>
   );
 }

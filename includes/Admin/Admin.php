@@ -39,6 +39,8 @@ final class Admin {
 	 */
 	public function register(): void {
 		add_action( 'admin_menu', array( $this, 'menu' ) );
+		add_action( 'admin_menu', array( $this, 'align_submenu' ), 999 );
+		add_action( 'admin_head', array( $this, 'menu_css' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'assets' ) );
 		add_filter( 'plugin_action_links_' . RANKCRAFT_SEO_BASENAME, array( $this, 'action_links' ) );
 		add_filter( 'user_has_cap', array( $this, 'admin_caps' ), 10, 1 );
@@ -128,6 +130,88 @@ final class Admin {
 	}
 
 	/**
+	 * The WordPress submenu lists the same sections, in the same order and with the same names, as the
+	 * app sidebar (src/admin/layout.tsx). Pages that live as tabs inside a section stay registered (their
+	 * URLs keep working) but are not listed twice.
+	 */
+	public function align_submenu(): void {
+		global $submenu;
+		$top = current_user_can( Capabilities::MANAGE ) ? 'rankcraft-seo' : 'rankcraft-seo-content';
+		if ( empty( $submenu[ $top ] ) || ! is_array( $submenu[ $top ] ) ) {
+			return;
+		}
+		$by_slug = array();
+		foreach ( $submenu[ $top ] as $entry ) {
+			$by_slug[ $entry[2] ] = $entry;
+		}
+		$pages    = self::pages();
+		$sections = array(
+			array( __( 'SEO Overview', 'rankcraft-seo' ), array( 'dashboard' ), '' ),
+			array( __( 'SEO Plugins', 'rankcraft-seo' ), array( 'modules' ), '' ),
+			array( __( 'Analytics', 'rankcraft-seo' ), array( 'analytics' ), '' ),
+			array( __( 'SEO Analysis', 'rankcraft-seo' ), array( 'analyzer' ), '' ),
+			array( __( 'Titles & Meta', 'rankcraft-seo' ), array( 'titles' ), '' ),
+			array( __( 'Search Appearance', 'rankcraft-seo' ), array( 'content', 'images' ), '' ),
+			array( __( 'XML Sitemap', 'rankcraft-seo' ), array( 'sitemap', 'news-sitemap', 'video-sitemap', 'podcast' ), '' ),
+			array( __( 'Schema', 'rankcraft-seo' ), array( 'schema' ), '' ),
+			array( __( 'Redirects', 'rankcraft-seo' ), array( 'redirections' ), '' ),
+			array( __( '404 Monitor', 'rankcraft-seo' ), array( 'redirections' ), '404' ),
+			array( __( 'Keyword Rank Tracker', 'rankcraft-seo' ), array( 'rank-tracker' ), '' ),
+			array( __( 'SEO Audit', 'rankcraft-seo' ), array( 'reports' ), '' ),
+			array( __( 'AI SEO', 'rankcraft-seo' ), array( 'ai' ), '' ),
+			array( __( 'Internal Linking', 'rankcraft-seo' ), array( 'link-tools' ), '' ),
+			array( __( 'Local SEO', 'rankcraft-seo' ), array( 'local', 'woocommerce' ), '' ),
+			array( __( 'Settings', 'rankcraft-seo' ), array( 'settings', 'import', 'status', 'pro-settings', 'hub' ), '' ),
+		);
+		$listed = array();
+		$items  = array();
+		foreach ( $sections as [ $label, $routes, $tab ] ) {
+			foreach ( $routes as $route ) {
+				$slug = $pages[ $route ][0] ?? '';
+				if ( '' === $slug || ! isset( $by_slug[ $slug ] ) ) {
+					continue;
+				}
+				$entry    = $by_slug[ $slug ];
+				$listed[] = $slug;
+				$suffix   = false !== strpos( (string) $entry[0], 'nxseo-menu-pro' ) ? ' <span class="nxseo-menu-pro">PRO</span>' : '';
+				$entry[0] = esc_html( $label ) . $suffix;
+				if ( '' !== $tab ) {
+					$entry[2] = 'admin.php?page=' . $slug . '&tab=' . $tab;
+				}
+				$items[] = $entry;
+				break;
+			}
+		}
+		// Pages that belong to a section as a tab are not listed again; anything unknown (other extensions) stays.
+		$tabbed = array();
+		foreach ( $sections as [ , $routes ] ) {
+			foreach ( $routes as $route ) {
+				if ( isset( $pages[ $route ][0] ) ) {
+					$tabbed[] = $pages[ $route ][0];
+				}
+			}
+		}
+		foreach ( $submenu[ $top ] as $entry ) {
+			if ( in_array( $entry[2], $listed, true ) ) {
+				continue;
+			}
+			if ( in_array( $entry[2], $tabbed, true ) ) {
+				// Kept registered (WordPress checks the submenu before opening a page), hidden from the menu.
+				$entry[4] = trim( ( $entry[4] ?? '' ) . ' nxseo-menu-hidden' );
+			}
+			$items[] = $entry;
+		}
+		$submenu[ $top ] = $items; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
+	}
+
+	/**
+	 * Hides section tab pages from the WordPress menu (every admin screen).
+	 */
+	public function menu_css(): void {
+		echo '<style>#adminmenu .nxseo-menu-hidden{display:none}</style>';
+	}
+
+	/**
 	 * Whether a Pro-only route is available.
 	 *
 	 * @param string $route Route.
@@ -158,7 +242,8 @@ final class Admin {
 	public function body_class( $classes ): string {
 		$screen = get_current_screen();
 		if ( $screen && in_array( $screen->id, $this->hooks, true ) ) {
-			$classes .= ' rankcraft-seo-admin';
+			// The app has its own sidebar, so the WordPress menu is folded on its screens (as in PixelCraft; the user's own setting is not changed).
+			$classes .= ' rankcraft-seo-admin folded';
 		}
 		return (string) $classes;
 	}

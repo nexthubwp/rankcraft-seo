@@ -17,6 +17,7 @@ type Update = ReturnType<typeof useSettings>['update'];
 function General({ s, update }: { s: S; update: Update }) {
   return (
     <Card>
+      <CardHeader><CardTitle>{__('General', 'rankcraft-seo')}</CardTitle></CardHeader>
       <CardContent className="divide-y divide-gray-100 pt-2">
         <SwitchRow id="g-conflict" label={__('Output tags when another SEO plugin is active', 'rankcraft-seo')} help={__('Off by default to prevent duplicate titles, descriptions and schema.', 'rankcraft-seo')} checked={s.general.output_on_conflict} onChange={(v) => update({ general: { output_on_conflict: v } })} />
         <SwitchRow id="g-og" label={__('Open Graph tags', 'rankcraft-seo')} checked={s.general.opengraph} onChange={(v) => update({ general: { opengraph: v } })} />
@@ -76,6 +77,7 @@ function Advanced({ s, update }: { s: S; update: Update }) {
 function Performance({ s, update }: { s: S; update: Update }) {
   return (
     <Card>
+      <CardHeader><CardTitle>{__('Performance', 'rankcraft-seo')}</CardTitle></CardHeader>
       <CardContent className="divide-y divide-gray-100 pt-2">
         <SwitchRow id="p-cache" label={__('Cache analysis results', 'rankcraft-seo')} help={__('Identical content is not re-analyzed until the cache expires.', 'rankcraft-seo')} checked={s.performance.cache_analysis} onChange={(v) => update({ performance: { cache_analysis: v } })} />
         <div className="grid gap-4 py-3 sm:grid-cols-2">
@@ -93,6 +95,7 @@ function Breadcrumbs({ s, update }: { s: S; update: Update }) {
   return (
     <div className="grid gap-4 lg:grid-cols-2">
       <Card>
+        <CardHeader><CardTitle>{__('Breadcrumbs', 'rankcraft-seo')}</CardTitle></CardHeader>
         <CardContent className="space-y-1 pt-2">
           <SwitchRow id="b-on" label={__('Enable breadcrumbs', 'rankcraft-seo')} help={__('Also adds BreadcrumbList schema.', 'rankcraft-seo')} checked={b.enabled} onChange={(v) => update({ breadcrumbs: { enabled: v } })} />
           <SwitchRow id="b-home" label={__('Show homepage link', 'rankcraft-seo')} checked={b.show_home} onChange={(v) => update({ breadcrumbs: { show_home: v } })} />
@@ -112,7 +115,7 @@ function Breadcrumbs({ s, update }: { s: S; update: Update }) {
           <p><b>{__('Block editor / site editor:', 'rankcraft-seo')}</b> {__('add the “RankCraft Breadcrumbs” block.', 'rankcraft-seo')}</p>
           <p><b>{__('Shortcode:', 'rankcraft-seo')}</b> <code>[rankcraft_breadcrumbs]</code></p>
           <p><b>{__('Theme template (PHP):', 'rankcraft-seo')}</b></p>
-          <pre className="rounded-lg bg-gray-900 p-3 text-xs text-gray-100">{"<?php if ( function_exists( 'rankcraft_seo_breadcrumbs' ) ) {\n\trankcraft_seo_breadcrumbs();\n} ?>"}</pre>
+          <pre className="overflow-x-auto rounded-lg bg-gray-900 p-3 text-xs text-gray-100">{"<?php if ( function_exists( 'rankcraft_seo_breadcrumbs' ) ) {\n\trankcraft_seo_breadcrumbs();\n} ?>"}</pre>
           <div className="rounded-lg border border-gray-200 p-3">
             <p className="mb-1 text-xs text-gray-500">{__('Preview', 'rankcraft-seo')}</p>
             <p className="text-sm">{b.prefix && <span>{b.prefix} </span>}{b.show_home && <><span className="text-neutral-900">{b.home_label}</span> {b.separator} </>}<span className="text-neutral-900">{__('Category', 'rankcraft-seo')}</span>{b.show_current && <> {b.separator} <span>{__('Post title', 'rankcraft-seo')}</span></>}</p>
@@ -190,6 +193,7 @@ function Other({ s, update }: { s: S; update: Update }) {
         </CardContent>
       </Card>
       <Card>
+        <CardHeader><CardTitle>{__('Data', 'rankcraft-seo')}</CardTitle></CardHeader>
         <CardContent className="divide-y divide-gray-100 pt-2">
           <SwitchRow id="o-upgrade" label={__('Show Pro feature hints', 'rankcraft-seo')} help={__('Small, dismissible tips about RankCraft SEO Pro inside these screens.', 'rankcraft-seo')} checked={s.other.show_upgrade_prompts} onChange={(v) => update({ other: { show_upgrade_prompts: v } })} />
           <SwitchRow id="o-remove" label={__('Remove all data on uninstall', 'rankcraft-seo')} help={__('Off by default: deleting the plugin keeps your SEO titles, descriptions and settings. Turn on only if you want everything erased.', 'rankcraft-seo')} checked={s.other.remove_data_on_uninstall} onChange={(v) => update({ other: { remove_data_on_uninstall: v } })} />
@@ -314,7 +318,7 @@ export default function Settings() {
     <div>
       <PageHeader icon={<SettingsIcon />} title={__('SEO Settings', 'rankcraft-seo')} />
       <Tabs value={tab} onValueChange={(v) => setParam('tab', v)}>
-        <TabsList>
+        <TabsList section>
           <TabsTrigger value="general">{__('General', 'rankcraft-seo')}</TabsTrigger>
           <TabsTrigger value="advanced">{__('Advanced', 'rankcraft-seo')}</TabsTrigger>
           <TabsTrigger value="performance">{__('Performance', 'rankcraft-seo')}</TabsTrigger>
@@ -326,16 +330,16 @@ export default function Settings() {
           <TabsTrigger value="links">{__('Links & community', 'rankcraft-seo')}</TabsTrigger>
           <TabsTrigger value="other">{__('Other', 'rankcraft-seo')}</TabsTrigger>
         </TabsList>
-        <TabsContent value="general"><General s={s} update={update} /></TabsContent>
-        <TabsContent value="advanced"><Advanced s={s} update={update} /></TabsContent>
-        <TabsContent value="performance"><Performance s={s} update={update} /></TabsContent>
+        <TabsContent value="general" className="max-w-3xl"><General s={s} update={update} /></TabsContent>
+        <TabsContent value="advanced" className="max-w-3xl"><Advanced s={s} update={update} /></TabsContent>
+        <TabsContent value="performance" className="max-w-3xl"><Performance s={s} update={update} /></TabsContent>
         <TabsContent value="breadcrumbs"><Breadcrumbs s={s} update={update} /></TabsContent>
-        <TabsContent value="webmaster"><Webmaster s={s} update={update} /></TabsContent>
-        <TabsContent value="roles"><Roles s={s} meta={meta} update={update} /></TabsContent>
-        <TabsContent value="indexing"><Indexing s={s} meta={meta} update={update} /></TabsContent>
-        <TabsContent value="llms"><Llms s={s} meta={meta} update={update} /></TabsContent>
-        <TabsContent value="links"><LinksAndCommunity s={s} update={update} /></TabsContent>
-        <TabsContent value="other"><Other s={s} update={update} /></TabsContent>
+        <TabsContent value="webmaster" className="max-w-3xl"><Webmaster s={s} update={update} /></TabsContent>
+        <TabsContent value="roles" className="max-w-3xl"><Roles s={s} meta={meta} update={update} /></TabsContent>
+        <TabsContent value="indexing" className="max-w-3xl"><Indexing s={s} meta={meta} update={update} /></TabsContent>
+        <TabsContent value="llms" className="max-w-3xl"><Llms s={s} meta={meta} update={update} /></TabsContent>
+        <TabsContent value="links" className="max-w-3xl"><LinksAndCommunity s={s} update={update} /></TabsContent>
+        <TabsContent value="other" className="max-w-3xl"><Other s={s} update={update} /></TabsContent>
       </Tabs>
       <SaveBar dirty={dirty} saving={saving} onSave={save} onReset={reset} />
     </div>

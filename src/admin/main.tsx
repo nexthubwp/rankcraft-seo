@@ -2,12 +2,13 @@ import { Area, AreaChart, Bar, BarChart, CartesianGrid, Cell, Legend, Line, Line
 import React, { useSyncExternalStore } from 'react';
 import * as ReactDOM from 'react-dom';
 import { createRoot } from 'react-dom/client';
+import '@/styles/fonts.css';
 import '@/styles/base.css';
 import { configureApi, api } from '@/lib/api';
 import { registry } from '@/lib/registry';
 import type { AppData } from '@/lib/types';
 import { AppProvider, useApp } from './context';
-import { AppHeader, AppSidebar, SaveBar } from './layout';
+import { AppLayout, SaveBar } from './layout';
 import { Toaster, toast } from '@/components/toast';
 import * as np from '@/components/np';
 import * as primitives from '@/components/ui/primitives';
@@ -41,18 +42,12 @@ function Router() {
 
 function Shell() {
   return (
-    <div className="flex min-h-[calc(100vh-32px)] bg-neutral-50">
-      <AppSidebar />
-      <div className="flex min-w-0 flex-1 flex-col">
-        <AppHeader />
-        <main className="min-w-0 flex-1 px-4 py-6 sm:px-6 xl:px-8 xl:py-8">
-          <div className="mx-auto w-full max-w-[1280px]">
-            <Router />
-          </div>
-        </main>
-      </div>
+    <>
+      <AppLayout>
+        <Router />
+      </AppLayout>
       <Toaster />
-    </div>
+    </>
   );
 }
 

@@ -3,7 +3,7 @@
  * Plugin Name:       RankCraft SEO
  * Plugin URI:        https://wordpress.org/plugins/rankcraft-seo/
  * Description:       Complete on-page SEO for WordPress: titles and meta, content analysis, JSON-LD schema, XML sitemaps, robots.txt, breadcrumbs, Open Graph, Twitter Cards, image SEO and migration from other SEO plugins.
- * Version:           2.1.0
+ * Version:           2.3.0
  * Requires at least: 6.4
  * Requires PHP:      8.1
  * Author:            RankCraft
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RANKCRAFT_SEO_VERSION', '2.1.0' );
+define( 'RANKCRAFT_SEO_VERSION', '2.3.0' );
 define( 'RANKCRAFT_SEO_DB_VERSION', '1.1.0' );
 define( 'RANKCRAFT_SEO_FILE', __FILE__ );
 define( 'RANKCRAFT_SEO_DIR', plugin_dir_path( __FILE__ ) );

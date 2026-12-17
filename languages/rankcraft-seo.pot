@@ -8,19 +8,18 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-13T21:13:11+00:00\n"
-"Project-Id-Version: RankCraft SEO 2.1.0\n"
+"POT-Creation-Date: 2026-12-17T19:57:40+00:00\n"
+"Project-Id-Version: RankCraft SEO 2.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rankcraft-seo\n"
 "X-Domain: rankcraft-seo\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 #: rankcraft-seo.php:3
-#: includes/Admin/Admin.php:110
+#: includes/Admin/Admin.php:112
 #: includes/Admin/Editor.php:137
 #: includes/Admin/TermFields.php:51
 #: includes/Core/Legacy.php:318
-#: build/admin.js:572
 msgid "RankCraft SEO"
 msgstr ""
 
@@ -39,111 +38,180 @@ msgstr ""
 msgid "RankCraft"
 msgstr ""
 
-#: includes/Admin/Admin.php:66
-#: build/admin.js:572
+#: includes/Admin/Admin.php:68
+#: build/admin.js:553
 msgid "Dashboard"
 msgstr ""
 
-#: includes/Admin/Admin.php:67
+#: includes/Admin/Admin.php:69
 #: includes/Core/Features.php:30
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "SEO Analyzer"
 msgstr ""
 
-#: includes/Admin/Admin.php:68
-#: build/admin.js:573
+#: includes/Admin/Admin.php:70
+#: build/admin.js:554
 msgid "Content SEO"
 msgstr ""
 
-#: includes/Admin/Admin.php:69
-#: build/admin.js:573
+#: includes/Admin/Admin.php:71
+#: includes/Admin/Admin.php:153
+#: build/admin.js:552
+#: build/admin.js:554
 msgid "Titles & Meta"
 msgstr ""
 
-#: includes/Admin/Admin.php:70
-#: build/admin.js:573
-#: build/editor.js:166
+#: includes/Admin/Admin.php:72
+#: includes/Admin/Admin.php:156
+#: build/admin.js:552
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Schema"
 msgstr ""
 
-#: includes/Admin/Admin.php:71
+#: includes/Admin/Admin.php:73
 #: includes/Core/Modules.php:46
 #: includes/Sitemap/Stylesheet.php:26
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "Sitemap"
 msgstr ""
 
-#: includes/Admin/Admin.php:72
+#: includes/Admin/Admin.php:74
 #: includes/Core/Modules.php:47
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Redirections"
 msgstr ""
 
-#: includes/Admin/Admin.php:73
+#: includes/Admin/Admin.php:75
 #: includes/Core/Features.php:35
 #: includes/Core/Modules.php:50
-#: build/admin.js:572
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Image SEO"
 msgstr ""
 
-#: includes/Admin/Admin.php:74
+#: includes/Admin/Admin.php:76
+#: includes/Admin/Admin.php:163
 #: includes/Core/Features.php:42
 #: includes/Core/Modules.php:51
-#: build/admin.js:580
+#: build/admin.js:552
+#: build/admin.js:561
 msgid "Local SEO"
 msgstr ""
 
-#: includes/Admin/Admin.php:75
+#: includes/Admin/Admin.php:77
 #: includes/Core/Features.php:43
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "WooCommerce SEO"
 msgstr ""
 
-#: includes/Admin/Admin.php:76
-#: build/admin.js:579
+#: includes/Admin/Admin.php:78
+#: includes/Admin/Admin.php:161
+#: build/admin.js:552
+#: build/admin.js:560
 msgid "AI SEO"
 msgstr ""
 
-#: includes/Admin/Admin.php:77
+#: includes/Admin/Admin.php:79
+#: includes/Admin/Admin.php:151
 #: includes/Core/Modules.php:55
-#: build/admin.js:581
+#: build/admin.js:552
+#: build/admin.js:562
 msgid "Analytics"
 msgstr ""
 
-#: includes/Admin/Admin.php:78
-#: includes/Admin/Admin.php:249
-#: build/admin.js:572
-#: build/admin.js:579
-#: build/admin.js:580
+#: includes/Admin/Admin.php:80
+#: includes/Admin/Admin.php:164
+#: includes/Admin/Admin.php:334
+#: build/admin.js:552
+#: build/admin.js:553
+#: build/admin.js:560
+#: build/admin.js:561
 msgid "Settings"
 msgstr ""
 
-#: includes/Admin/Admin.php:79
-#: build/admin.js:581
+#: includes/Admin/Admin.php:81
+#: build/admin.js:553
+#: build/admin.js:562
 msgid "Modules"
 msgstr ""
 
-#: includes/Admin/Admin.php:80
+#: includes/Admin/Admin.php:82
 #: includes/Core/Features.php:36
-#: build/admin.js:579
-#: build/admin.js:580
+#: build/admin.js:560
+#: build/admin.js:561
 msgid "Import & Export"
 msgstr ""
 
-#: includes/Admin/Admin.php:81
-#: build/admin.js:581
+#: includes/Admin/Admin.php:83
+#: build/admin.js:562
 msgid "Status & Tools"
 msgstr ""
 
-#: includes/Admin/Admin.php:82
-#: build/admin.js:581
+#: includes/Admin/Admin.php:84
+#: build/admin.js:562
 msgid "Setup Wizard"
 msgstr ""
 
+#: includes/Admin/Admin.php:149
+#: build/admin.js:552
+msgid "SEO Overview"
+msgstr ""
+
 #: includes/Admin/Admin.php:150
+#: build/admin.js:552
+msgid "SEO Plugins"
+msgstr ""
+
+#: includes/Admin/Admin.php:152
+#: build/admin.js:552
+msgid "SEO Analysis"
+msgstr ""
+
+#: includes/Admin/Admin.php:154
+#: build/admin.js:552
+msgid "Search Appearance"
+msgstr ""
+
+#: includes/Admin/Admin.php:155
+#: includes/Core/Features.php:32
+#: includes/Sitemap/Stylesheet.php:21
+#: build/admin.js:552
+msgid "XML Sitemap"
+msgstr ""
+
+#: includes/Admin/Admin.php:157
+#: build/admin.js:552
+#: build/admin.js:561
+#: build/admin.js:562
+msgid "Redirects"
+msgstr ""
+
+#: includes/Admin/Admin.php:158
+#: includes/Core/Features.php:41
+#: includes/Core/Modules.php:48
+#: build/admin.js:552
+#: build/admin.js:561
+msgid "404 Monitor"
+msgstr ""
+
+#: includes/Admin/Admin.php:159
+#: build/admin.js:552
+msgid "Keyword Rank Tracker"
+msgstr ""
+
+#: includes/Admin/Admin.php:160
+#: build/admin.js:552
+msgid "SEO Audit"
+msgstr ""
+
+#: includes/Admin/Admin.php:162
+#: build/admin.js:552
+msgid "Internal Linking"
+msgstr ""
+
+#: includes/Admin/Admin.php:234
 msgid "RankCraft SEO requires JavaScript."
 msgstr ""
 
@@ -152,8 +220,8 @@ msgid "RankCraft SEO: compiled assets are missing. Run \"npm run build\" in the 
 msgstr ""
 
 #: includes/Admin/TermFields.php:54
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "SEO title"
 msgstr ""
 
@@ -162,28 +230,28 @@ msgid "Leave empty to use the template from Titles & Meta. Variables such as %%t
 msgstr ""
 
 #: includes/Admin/TermFields.php:59
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Meta description"
 msgstr ""
 
 #: includes/Admin/TermFields.php:63
 #: includes/Analyzer/Analyzer.php:68
 #: includes/Metadata/TemplateVars.php:33
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/editor.js:164
-#: build/editor.js:166
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/editor.js:169
+#: build/editor.js:171
 msgid "Focus keyword"
 msgstr ""
 
 #: includes/Admin/TermFields.php:67
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Canonical URL"
 msgstr ""
 
 #: includes/Admin/TermFields.php:71
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Robots"
 msgstr ""
 
@@ -192,14 +260,14 @@ msgid "Default for this taxonomy"
 msgstr ""
 
 #: includes/Admin/TermFields.php:75
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Index"
 msgstr ""
 
 #: includes/Admin/TermFields.php:76
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Noindex"
 msgstr ""
 
@@ -208,8 +276,8 @@ msgid "Nofollow"
 msgstr ""
 
 #: includes/Admin/TermFields.php:79
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Exclude from sitemap"
 msgstr ""
 
@@ -226,7 +294,7 @@ msgid "Social image URL"
 msgstr ""
 
 #: includes/Admin/TermFields.php:95
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Breadcrumb title"
 msgstr ""
 
@@ -411,8 +479,8 @@ msgstr ""
 
 #: includes/Analyzer/Analyzer.php:168
 #: includes/Sitemap/Stylesheet.php:24
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Images"
 msgstr ""
 
@@ -447,7 +515,7 @@ msgstr[1] ""
 
 #. translators: %d: count
 #: includes/Analyzer/Analyzer.php:179
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Internal links"
 msgstr ""
 
@@ -464,7 +532,7 @@ msgstr ""
 
 #. translators: %d: count
 #: includes/Analyzer/Analyzer.php:181
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "External links"
 msgstr ""
 
@@ -632,12 +700,11 @@ msgstr ""
 
 #: includes/Breadcrumbs/Breadcrumbs.php:150
 #: includes/Metadata/TemplateVars.php:113
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Page not found"
 msgstr ""
 
 #: includes/Breadcrumbs/Breadcrumbs.php:279
-#: build/admin.js:572
 msgid "Breadcrumb"
 msgstr ""
 
@@ -662,16 +729,11 @@ msgid "Article, WebSite, WebPage, Organization, Person, BreadcrumbList."
 msgstr ""
 
 #: includes/Core/Features.php:32
-#: includes/Sitemap/Stylesheet.php:21
-msgid "XML Sitemap"
-msgstr ""
-
-#: includes/Core/Features.php:32
 msgid "Sitemap index with posts, pages, taxonomies and images."
 msgstr ""
 
 #: includes/Core/Features.php:33
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Robots.txt"
 msgstr ""
 
@@ -680,8 +742,9 @@ msgid "Edit the virtual robots.txt."
 msgstr ""
 
 #: includes/Core/Features.php:34
-#: build/admin.js:572
-#: build/admin.js:579
+#: build/admin.js:552
+#: build/admin.js:556
+#: build/admin.js:560
 msgid "Breadcrumbs"
 msgstr ""
 
@@ -706,7 +769,7 @@ msgid "Multiple focus keywords, advanced readability, site-wide audits and repor
 msgstr ""
 
 #: includes/Core/Features.php:39
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Advanced Schema Builder"
 msgstr ""
 
@@ -723,13 +786,6 @@ msgid "301/302/307/410 and regex redirects with hit counters."
 msgstr ""
 
 #: includes/Core/Features.php:41
-#: includes/Core/Modules.php:48
-#: build/admin.js:572
-#: build/admin.js:580
-msgid "404 Monitor"
-msgstr ""
-
-#: includes/Core/Features.php:41
 msgid "Log broken URLs and fix them with redirects."
 msgstr ""
 
@@ -742,7 +798,7 @@ msgid "Product schema, SKU, price, availability and product SEO."
 msgstr ""
 
 #: includes/Core/Features.php:44
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "AI SEO Assistant"
 msgstr ""
 
@@ -767,7 +823,7 @@ msgid "Historical search performance reports and keyword tracking."
 msgstr ""
 
 #: includes/Core/Features.php:47
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Advanced Image SEO"
 msgstr ""
 
@@ -792,7 +848,7 @@ msgid "Redirect rules with regular expressions and capture groups."
 msgstr ""
 
 #: includes/Core/Features.php:50
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Keyword tracking"
 msgstr ""
 
@@ -801,7 +857,7 @@ msgid "Track positions for chosen keywords and keep up to 16 months of Search Co
 msgstr ""
 
 #: includes/Core/Features.php:51
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Advanced WooCommerce SEO"
 msgstr ""
 
@@ -834,7 +890,8 @@ msgid "The old NexPress SEO plugins are deactivated. You can delete them from th
 msgstr ""
 
 #: includes/Core/Legacy.php:322
-#: build/admin.js:572
+#: build/admin.js:552
+#: build/admin.js:553
 msgid "Dismiss"
 msgstr ""
 
@@ -903,7 +960,7 @@ msgid "Google Search Console overview and the Google Analytics 4 tag."
 msgstr ""
 
 #: includes/Core/Modules.php:56
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Instant Indexing"
 msgstr ""
 
@@ -920,9 +977,9 @@ msgid "Serve an llms.txt file that points AI tools to your key content."
 msgstr ""
 
 #: includes/Core/Modules.php:58
-#: build/admin.js:572
-#: build/admin.js:577
-#: build/admin.js:579
+#: build/admin.js:552
+#: build/admin.js:558
+#: build/admin.js:560
 msgid "Role Manager"
 msgstr ""
 
@@ -1067,15 +1124,15 @@ msgid "Continue to Google"
 msgstr ""
 
 #: includes/Google/Broker.php:516
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/admin.js:579
-#: build/editor.js:166
+#: build/admin.js:552
+#: build/admin.js:554
+#: build/admin.js:560
+#: build/editor.js:171
 msgid "Cancel"
 msgstr ""
 
 #: includes/Google/Broker.php:517
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Connect Google account"
 msgstr ""
 
@@ -1110,7 +1167,7 @@ msgid "Too many Google connection requests. Try again in a few minutes."
 msgstr ""
 
 #: includes/Google/BrokerClient.php:132
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The Google sign-in could not be completed. Try again."
 msgstr ""
 
@@ -1159,7 +1216,7 @@ msgid "The NextPress Hub could not be reached. Your Google connection is kept; t
 msgstr ""
 
 #: includes/Google/HubLink.php:180
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google sign-in has not been set up on your NextPress Hub yet. Ask the Hub administrator to add the Google OAuth client."
 msgstr ""
 
@@ -1195,7 +1252,7 @@ msgid "Google returned an error."
 msgstr ""
 
 #: includes/Google/OAuth.php:67
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google OAuth is not configured on the RankCraft server yet. Please try again later or contact RankCraft support."
 msgstr ""
 
@@ -1364,23 +1421,23 @@ msgstr ""
 
 #: includes/Local/LocalSEO.php:93
 #: includes/Schema/Types.php:56
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Street address"
 msgstr ""
 
 #: includes/Local/LocalSEO.php:93
 #: includes/Schema/Types.php:57
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "City"
 msgstr ""
 
 #: includes/Local/LocalSEO.php:93
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Country"
 msgstr ""
 
 #: includes/Local/LocalSEO.php:162
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Closed"
 msgstr ""
 
@@ -1393,9 +1450,9 @@ msgid "Post or page title"
 msgstr ""
 
 #: includes/Metadata/TemplateVars.php:25
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/editor.js:169
 msgid "Site title"
 msgstr ""
 
@@ -1404,10 +1461,10 @@ msgid "Site tagline"
 msgstr ""
 
 #: includes/Metadata/TemplateVars.php:27
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/admin.js:575
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/admin.js:556
+#: build/editor.js:169
 msgid "Separator"
 msgstr ""
 
@@ -1436,25 +1493,25 @@ msgid "Page number (e.g. \"Page 2 of 4\")"
 msgstr ""
 
 #: includes/Metadata/TemplateVars.php:35
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Term name"
 msgstr ""
 
 #: includes/Metadata/TemplateVars.php:36
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Term description"
 msgstr ""
 
 #: includes/Metadata/TemplateVars.php:37
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search phrase"
 msgstr ""
 
 #: includes/Metadata/TemplateVars.php:38
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Current year"
 msgstr ""
 
@@ -1790,18 +1847,18 @@ msgstr ""
 
 #: includes/Schema/Types.php:54
 #: includes/Schema/Types.php:147
-#: build/admin.js:580
+#: build/admin.js:561
 #: build/blocks.js:1
 msgid "Description"
 msgstr ""
 
 #: includes/Schema/Types.php:58
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Region / state"
 msgstr ""
 
 #: includes/Schema/Types.php:59
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Postal code"
 msgstr ""
 
@@ -1837,12 +1894,12 @@ msgid "Supplies"
 msgstr ""
 
 #: includes/Schema/Types.php:72
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Tools"
 msgstr ""
 
 #: includes/Schema/Types.php:73
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Steps"
 msgstr ""
 
@@ -1876,9 +1933,9 @@ msgstr ""
 
 #: includes/Schema/Types.php:85
 #: includes/Schema/Types.php:129
-#: build/admin.js:572
-#: build/admin.js:577
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/admin.js:558
+#: build/editor.js:169
 msgid "Category"
 msgstr ""
 
@@ -1899,7 +1956,7 @@ msgid "Service type"
 msgstr ""
 
 #: includes/Schema/Types.php:93
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Area served"
 msgstr ""
 
@@ -1908,7 +1965,7 @@ msgid "Event"
 msgstr ""
 
 #: includes/Schema/Types.php:98
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Start"
 msgstr ""
 
@@ -1921,8 +1978,8 @@ msgid "Attendance"
 msgstr ""
 
 #: includes/Schema/Types.php:101
-#: build/admin.js:579
-#: build/admin.js:581
+#: build/admin.js:560
+#: build/admin.js:562
 msgid "Status"
 msgstr ""
 
@@ -1963,8 +2020,8 @@ msgid "Book"
 msgstr ""
 
 #: includes/Schema/Types.php:116
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Author"
 msgstr ""
 
@@ -2002,7 +2059,7 @@ msgstr ""
 
 #: includes/Schema/Types.php:130
 #: includes/Schema/Types.php:193
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Cuisine"
 msgstr ""
 
@@ -2117,7 +2174,7 @@ msgid "Item list"
 msgstr ""
 
 #: includes/Schema/Types.php:168
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Items"
 msgstr ""
 
@@ -2126,7 +2183,7 @@ msgid "Profile page"
 msgstr ""
 
 #: includes/Schema/Types.php:171
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Person name"
 msgstr ""
 
@@ -2135,19 +2192,19 @@ msgid "Profile URLs"
 msgstr ""
 
 #: includes/Schema/Types.php:176
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Local business"
 msgstr ""
 
 #: includes/Schema/Types.php:176
 #: includes/Schema/Types.php:193
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Phone"
 msgstr ""
 
 #: includes/Schema/Types.php:176
 #: includes/Schema/Types.php:193
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Price range"
 msgstr ""
 
@@ -2156,7 +2213,7 @@ msgid "Person"
 msgstr ""
 
 #: includes/Schema/Types.php:180
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Email"
 msgstr ""
 
@@ -2193,7 +2250,7 @@ msgid "Restaurant"
 msgstr ""
 
 #: includes/Schema/Types.php:193
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Menu URL"
 msgstr ""
 
@@ -2218,7 +2275,7 @@ msgid "Custom schema must be a JSON object with an \"@type\"."
 msgstr ""
 
 #: includes/Sitemap/AuthorProvider.php:24
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Authors"
 msgstr ""
 
@@ -2242,4001 +2299,4076 @@ msgstr ""
 msgid "RankCraft SEO requires PHP 8.1 or newer."
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:579
-#: build/editor.js:164
-#: build/editor.js:166
+#: build/admin.js:552
+#: build/admin.js:560
+#: build/editor.js:169
+#: build/editor.js:171
 msgid "Close"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Overview"
+#: build/admin.js:552
+#: build/editor.js:169
+msgid "More"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Optimize"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Technical SEO"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Business"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:581
-msgid "System"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Rank Tracker"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Track positions, groups and search visibility for the keywords you choose, from your own Search Console data."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Link Tools"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Find orphan content and broken links, edit SEO metadata in bulk with CSV, and analyze competitor pages."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Free"
-msgstr ""
-
-#: build/admin.js:572
-msgid "RankCraft SEO Pro is included with an eligible NextPress Hub membership. Your existing settings and data are kept either way."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Check membership"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Learn about Pro"
-msgstr ""
-
-#: build/admin.js:572
-msgid "RankCraft SEO Pro"
-msgstr ""
-
-#: build/admin.js:572
-msgid "RankCraft SEO Free"
-msgstr ""
-
-#: build/admin.js:572
-#, js-format
-msgid "Membership: %s"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Membership active"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Pro is installed but not active."
-msgstr ""
-
-#: build/admin.js:572
-#, js-format
-msgid "Version %s"
-msgstr ""
-
-#: build/admin.js:572
-msgid "RankCraft SEO dashboard"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:581
-msgid "Page"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Separator & homepage title"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Knowledge graph & logo"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Social sharing (Open Graph, Twitter)"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Author archives"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Date, search & 404 titles"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:573
-msgid "Sitemap settings"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Robots.txt editor"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Webmaster verification"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Uninstall & data removal"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Import from Yoast, Rank Math, AIOSEO"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Export / backup SEO data"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Missing image ALT text"
-msgstr ""
-
-#: build/admin.js:572
-msgid "JSON-LD schema preview"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Setting"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Search…"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Search"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Search RankCraft SEO"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Search pages and settings…"
-msgstr ""
-
-#: build/admin.js:572
-msgid "No matches."
-msgstr ""
-
-#: build/admin.js:572
-#, js-format
-msgid "Notifications (%d)"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Notifications"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:581
+#: build/admin.js:552
+#: build/admin.js:562
 msgid "Loading…"
 msgstr ""
 
-#: build/admin.js:572
-msgid "All clear. No issues found."
+#: build/admin.js:552
+msgid "This could not be loaded"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Help"
+#: build/admin.js:552
+msgid "Try again"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Support forum"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Breadcrumbs usage"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:581
-msgid "Setup wizard"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Account menu"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Your profile"
-msgstr ""
-
-#: build/admin.js:572
-msgid "NextPress Hub connection"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Visit site"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Open navigation"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Navigation"
-msgstr ""
-
-#: build/admin.js:572
-msgid "You have unsaved changes."
-msgstr ""
-
-#: build/admin.js:572
-#: build/editor.js:166
-msgid "Discard"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Save changes"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Something went wrong"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Retry"
-msgstr ""
-
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "Confirm"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "Nothing here yet"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 #, js-format
 msgid "%d items"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "Pagination"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 #, js-format
 msgid "%1$d items · page %2$d of %3$d"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "Previous page"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "Next page"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "/ 100"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "N/A"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:552
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Passed"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:166
+#: build/admin.js:552
+#: build/admin.js:553
+#: build/editor.js:171
 msgid "Warning"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:552
 msgid "Failed"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:166
+#: build/admin.js:552
+#: build/editor.js:171
 msgid "Nothing here."
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/editor.js:164
+#: build/admin.js:552
+msgid "Check membership"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Compare plans"
+msgstr ""
+
+#: build/admin.js:552
+msgid "RankCraft SEO Pro is installed, but this site is not verified for Pro access."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Included with RankCraft SEO Pro through an eligible NextPress Hub membership. There is no separate licence key."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Available with RankCraft SEO Pro through an eligible NextPress Hub membership."
+msgstr ""
+
+#: build/admin.js:552
+msgid "RankCraft SEO Pro is available exclusively through NextPress Hub membership. There is no separate licence key."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Not now"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Learn about membership"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Included"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Not included"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Free and Pro compared"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Feature"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Free"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Pro"
+msgstr ""
+
+#: build/admin.js:552
+msgid "RankCraft SEO Pro is part of NextPress Hub"
+msgstr ""
+
+#: build/admin.js:552
+msgid "There is no separate licence key. An eligible NextPress Hub membership unlocks Pro on your connected websites, and you install it from the Hub."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Open NextPress Hub"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Track positions, groups and search visibility for the keywords you choose, from your own Search Console data."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Scheduled SEO reports with score trends, issues and search performance, sent by email."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Find orphan content and broken links, edit SEO metadata in bulk with CSV, and analyze competitor pages."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Membership"
+msgstr ""
+
+#: build/admin.js:552
+#: build/admin.js:554
+#: build/admin.js:560
+msgid "General"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Pro active"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Pro locked"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Free edition"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Expand sidebar"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Collapse sidebar"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Collapse"
+msgstr ""
+
+#: build/admin.js:552
+#: build/admin.js:553
+#: build/admin.js:562
+msgid "Page"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Separator & homepage title"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Knowledge graph & logo"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Social sharing (Open Graph, Twitter)"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Author archives"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Date, search & 404 titles"
+msgstr ""
+
+#: build/admin.js:552
+#: build/admin.js:554
+msgid "Sitemap settings"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Robots.txt editor"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Webmaster verification"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Uninstall & data removal"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Import from Yoast, Rank Math, AIOSEO"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Export / backup SEO data"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Missing image ALT text"
+msgstr ""
+
+#: build/admin.js:552
+msgid "JSON-LD schema preview"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Setting"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Search (/)"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Search"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Search RankCraft SEO"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Search pages and settings…"
+msgstr ""
+
+#: build/admin.js:552
+msgid "No matches."
+msgstr ""
+
+#: build/admin.js:552
+#, js-format
+msgid "Notifications (%d)"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Notifications"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Nothing needs your attention."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Unlock Pro"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Get Pro"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Open menu"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Documentation"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Local SEO is switched off"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Turn on the Local SEO module to add your business details, opening hours and LocalBusiness schema."
+msgstr ""
+
+#: build/admin.js:552
+msgid "Open SEO Plugins"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Unsaved changes"
+msgstr ""
+
+#: build/admin.js:552
+msgid "You have unsaved changes"
+msgstr ""
+
+#: build/admin.js:552
+#: build/editor.js:171
+msgid "Discard"
+msgstr ""
+
+#: build/admin.js:552
+msgid "Save changes"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Value"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Show chart"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Show as table"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Day"
+msgstr ""
+
+#: build/admin.js:553
+#, js-format
+msgid "Chart: %s"
+msgstr ""
+
+#: build/admin.js:553
+msgid "No data for this period."
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/editor.js:169
 msgid "Title"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Excerpt"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:579
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/admin.js:560
+#: build/editor.js:169
 msgid "Date"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Modified date"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/editor.js:169
 msgid "Page number"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Custom field"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Insert variable"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 #, js-format
 msgid "%1$d / %2$d"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/editor.js:164
-#: build/editor.js:166
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/editor.js:169
+#: build/editor.js:171
 msgid "(no title)"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "No meta description. Search engines will choose a snippet from the page."
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "No image — add a featured or social image"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Select image"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Use this image"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Choose from media library"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Choose"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:164
+#: build/admin.js:553
+#: build/editor.js:169
 msgid "Remove image"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Included with RankCraft SEO Pro"
-msgstr ""
-
-#: build/admin.js:572
-msgid "RankCraft SEO Pro is available exclusively to NextPress Hub members. Your free features keep working either way."
-msgstr ""
-
-#: build/admin.js:572
-msgid "RankCraft SEO Pro is installed, but this site is not verified for Pro access."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Open NextPress Hub connection"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Get NextPress Hub membership"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Available with an eligible NextPress Hub membership."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Already a member? Download RankCraft SEO Pro from your NextPress Hub dashboard."
-msgstr ""
-
-#: build/admin.js:572
-msgid "RankCraft SEO Pro is available exclusively through NextPress Hub membership."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Not now"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Learn about membership"
-msgstr ""
-
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Settings saved."
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:166
+#: build/admin.js:553
+msgid "Last 28 days"
+msgstr ""
+
+#: build/admin.js:553
+#: build/editor.js:171
 msgid "Good"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Needs work"
 msgstr ""
 
-#: build/admin.js:572
-#: build/editor.js:166
+#: build/admin.js:553
+#: build/editor.js:171
 msgid "Poor"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Available with Search Console"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:581
+#: build/admin.js:553
+#: build/admin.js:562
 msgid "Connect Search Console"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "SEO score"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 #, js-format
-msgid "%1$s · average of %2$d analyzed items"
-msgstr ""
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "No content analyzed yet"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Organic traffic"
+#: build/admin.js:553
+msgid "Organic clicks"
 msgstr ""
 
-#: build/admin.js:572
-#, js-format
-msgid "Clicks from Google · %s"
-msgstr ""
-
-#: build/admin.js:572
-msgid "last 28 days"
-msgstr ""
-
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Search impressions"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 #, js-format
 msgid "CTR %s"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "From Google Search Console"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:581
+#: build/admin.js:553
+#: build/admin.js:562
 msgid "Average position"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Across all queries"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-msgid "Good (80+)"
+#: build/admin.js:553
+msgid "Indexable pages"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-msgid "Needs work (50–79)"
+#: build/admin.js:553
+#, js-format
+msgid "of %s published"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Poor (under 50)"
+#: build/admin.js:553
+#: build/admin.js:562
+msgid "Search performance"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:573
-msgid "Not analyzed"
+#: build/admin.js:553
+#, js-format
+msgid "Google Search Console · %s"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Fix"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:580
-#: build/admin.js:581
+#: build/admin.js:553
+#: build/admin.js:561
+#: build/admin.js:562
 msgid "Clicks"
 msgstr ""
 
-#: build/admin.js:572
-msgid "Sitemap regenerated."
+#: build/admin.js:553
+msgid "No clicks in this period."
 msgstr ""
 
-#: build/admin.js:572
-msgid "Your site’s SEO health, search performance and what to work on next."
+#: build/admin.js:553
+#: build/admin.js:562
+msgid "Impressions"
 msgstr ""
 
-#: build/admin.js:572
-#: build/admin.js:581
-#: build/editor.js:166
-msgid "Refresh"
+#: build/admin.js:553
+msgid "No impressions in this period."
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
+msgid "No search data yet"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Search performance is available with the Search Console integration."
+msgstr ""
+
+#: build/admin.js:553
+msgid "Connect Google Search Console to see clicks and impressions over time."
+msgstr ""
+
+#: build/admin.js:553
+msgid "Learn more"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+msgid "Good (80+)"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+msgid "Needs work (50–79)"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Poor (under 50)"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+msgid "Not analyzed"
+msgstr ""
+
+#: build/admin.js:553
+msgid "SEO health"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Open Content SEO"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Average score"
+msgstr ""
+
+#: build/admin.js:553
+#, js-format
+msgid "%1$s of %2$s items analyzed"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/editor.js:171
+msgid "Critical"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Info"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Missing meta description"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Missing focus keyword"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Set to noindex"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Image ALT coverage"
+msgstr ""
+
+#: build/admin.js:553
+#, js-format
+msgid "%s images without ALT text"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+msgid "Recommendations"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Focus keywords"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Content checks"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Issue"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Severity"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Action"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Fix"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Nothing to fix right now"
+msgstr ""
+
+#: build/admin.js:553
+msgid "New recommendations appear as your content changes."
+msgstr ""
+
+#: build/admin.js:553
+msgid "Score"
+msgstr ""
+
+#: build/admin.js:553
+msgid "No focus keywords yet"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Set a focus keyword in the post editor’s RankCraft SEO panel."
+msgstr ""
+
+#: build/admin.js:553
+msgid "Check"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Open"
+msgstr ""
+
+#: build/admin.js:553
+#, js-format
+msgid "Open: %s"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Recent activity"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Settings, imports, redirects and access changes."
+msgstr ""
+
+#: build/admin.js:553
+msgid "No activity yet"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Settings changes, imports and redirects are listed here."
+msgstr ""
+
+#: build/admin.js:553
+msgid "View activity log"
+msgstr ""
+
+#: build/admin.js:553
+msgid "XML sitemap for search engines."
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/admin.js:560
+#: build/admin.js:561
+msgid "Active"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Off"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+#: build/admin.js:562
+msgid "URLs"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Sitemaps"
+msgstr ""
+
+#: build/admin.js:553
+msgid "XML sitemap is off"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Turn on"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:554
+msgid "Regenerate"
+msgstr ""
+
+#: build/admin.js:553
+#, js-format
+msgid "%1$d of %2$d on"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Features you can turn on and off."
+msgstr ""
+
+#: build/admin.js:553
+msgid "Manage"
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:562
+msgid "On"
+msgstr ""
+
+#: build/admin.js:553
 msgid "Analyze a page"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
+msgid "Optimize content"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Fix missing ALT text"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Import from another plugin"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Quick actions"
+msgstr ""
+
+#: build/admin.js:553
+msgid "Sitemap regenerated."
+msgstr ""
+
+#: build/admin.js:553
+msgid "Your site’s SEO health, search performance and what to work on next."
+msgstr ""
+
+#: build/admin.js:553
+#: build/admin.js:562
+#: build/editor.js:171
+msgid "Refresh"
+msgstr ""
+
+#: build/admin.js:553
 msgid "Finish setting up RankCraft SEO"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "The setup wizard configures your site type, sitemap, indexing and modules in about two minutes."
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Start setup"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 #, js-format
 msgid "%s is active. To avoid duplicate tags RankCraft SEO is not printing frontend SEO output. Import your data, then deactivate the other plugin."
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Go to Import"
 msgstr ""
 
-#: build/admin.js:572
-msgid "SEO health"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Calculated from your published content and settings — no external data."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Open Content SEO"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Score distribution"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Checks"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Indexable pages"
-msgstr ""
-
-#: build/admin.js:572
-#, js-format
-msgid "of %d published"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Missing meta description"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Missing focus keyword"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Set to noindex"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Image ALT coverage"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:573
-msgid "Recommendations"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Most important first"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Nothing to fix right now"
-msgstr ""
-
-#: build/admin.js:572
-msgid "New recommendations appear as your content changes."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Content performance"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Clicks from Google search, and the on-page score of your focus keywords."
-msgstr ""
-
-#: build/admin.js:572
-msgid "On-page score of the pages you set focus keywords for."
-msgstr ""
-
-#: build/admin.js:572
-msgid "No focus keywords yet"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Set a focus keyword in the post editor’s RankCraft SEO panel."
-msgstr ""
-
-#: build/admin.js:572
-msgid "Recent SEO activity"
-msgstr ""
-
-#: build/admin.js:572
-msgid "No activity yet"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Settings changes, imports and redirects are listed here."
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/admin.js:579
-#: build/admin.js:580
-msgid "Active"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Off"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:573
-msgid "Regenerate"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:573
-#: build/admin.js:581
-msgid "URLs"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Sitemaps"
-msgstr ""
-
-#: build/admin.js:572
-msgid "XML sitemap is off"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Turn on"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Module status"
-msgstr ""
-
-#: build/admin.js:572
-#, js-format
-msgid "%1$d of %2$d modules on"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Manage"
-msgstr ""
-
-#: build/admin.js:572
-#: build/admin.js:581
-msgid "On"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Score any URL on this site"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Optimize content"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Titles, descriptions, keywords"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Fix missing ALT text"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Import from another plugin"
-msgstr ""
-
-#: build/admin.js:572
-msgid "Yoast, Rank Math, AIOSEO, SEOPress"
-msgstr ""
-
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Publish content to see SEO scores here."
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Search posts, pages, products…"
 msgstr ""
 
-#: build/admin.js:572
+#: build/admin.js:553
 msgid "Find content"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Score any page on this site out of 100 and get a prioritized list of fixes."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Page URL"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "…or pick content"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Focus keyword (optional)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Uses saved keyword"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Run analysis"
 msgstr ""
 
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Warnings"
 msgstr ""
 
-#: build/admin.js:573
-#: build/editor.js:166
-msgid "Critical"
-msgstr ""
-
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Words"
 msgstr ""
 
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Reading time"
 msgstr ""
 
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 #, js-format
 msgid "%d min"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Flesch score"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Links (int/ext)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Keyword"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:580
+#: build/admin.js:554
+#: build/admin.js:561
 msgid "Export CSV"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Print"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:579
+#: build/admin.js:554
+#: build/admin.js:560
 msgid "Edit"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Fix critical issues first, then warnings."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Run your first analysis"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Enter a URL on this site or search for a post. Analysis runs locally on your server; nothing is sent to external services."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Recent analyses"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Open page"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "No analyses yet."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Advanced analysis"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Deeper checks and site-wide audits."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Site-wide SEO audit"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Crawl every published URL and get a prioritized audit report."
 msgstr ""
 
-#: build/admin.js:573
-#: build/editor.js:166
+#: build/admin.js:554
+#: build/editor.js:171
 msgid "Multiple focus keywords"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Optimize one page for up to five keywords with separate checks."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Advanced readability"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Passive voice, transition words, consecutive sentences and more."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Scheduled SEO reports are available in RankCraft SEO Pro."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "Saved. New SEO score: %d/100"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Quick edit SEO"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Leave empty to use the post type template. Variables like %%title%% work here."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Default for this post type"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Save"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "All"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Poor (<50)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "No focus keyword"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "No meta description"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "Updated %d items."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Review SEO scores, focus keywords and indexing for all your content."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search content…"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search content"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Content type"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "All types"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "SEO status"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Sort by"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Newest"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Recently modified"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Highest score"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:579
+#: build/admin.js:554
+#: build/admin.js:560
 #, js-format
 msgid "%d selected"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Re-analyze"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Set noindex"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Set index"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Reset robots"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Include in sitemap"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "Clear"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:579
+#: build/admin.js:554
+#: build/admin.js:560
 msgid "Select all"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Meta"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:580
+#: build/admin.js:554
+#: build/admin.js:561
 msgid "Indexing"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search Console, last 28 days"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search (28 d)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Internal / external links out · incoming internal links"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:579
+#: build/admin.js:554
+#: build/admin.js:560
 msgid "Links"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Actions"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "Select %s"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Not set"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Using template"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Desc"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "default"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "no sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "%1$d clicks, %2$d impressions, position %3$s"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "%1$d internal, %2$d external, %3$d incoming"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Row actions"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Full analysis"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Open editor"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "View"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "No content matches these filters"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Bulk edit titles & descriptions"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Edit SEO titles and meta descriptions for many posts at once in a spreadsheet-style editor."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Sample Post Title"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "This is an example excerpt generated from the first sentences of your content."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "News"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Jane Doe"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "sample keyword"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Example Category"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "All posts filed under this example category."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "example search"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "SEO title template"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Meta description template"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Preview (sample data)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Title separator"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Used wherever %%sep%% appears in a template."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Custom separator"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Custom"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Homepage"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Used when the homepage shows your latest posts, or when the static front page has no custom SEO title."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Knowledge graph"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Tells search engines who is behind this website (Organization or Person schema)."
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "This website represents"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "An organization"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "A person"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "Organization name"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Logo / image"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Square, at least 112×112 px. Falls back to the theme’s custom logo."
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:580
+#: build/admin.js:554
+#: build/admin.js:561
 msgid "Social profiles"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Full URLs to your official profiles (used as sameAs)."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "Profile %d"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Remove profile"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:580
+#: build/admin.js:554
+#: build/admin.js:561
 msgid "Add profile"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Social sharing"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Open Graph tags"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Facebook, LinkedIn, WhatsApp and most social networks read these."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Twitter / X cards"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Default card type"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Summary with large image"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Summary"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "X / Twitter username"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Facebook App ID"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Default share image"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Used when content has no featured image. 1200×630 px recommended."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Robots meta defaults"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Preview limits applied to indexable pages."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Max snippet length"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "-1 = no limit"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Max image preview"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Max video preview (seconds)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "%s titles & meta"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Defaults used when an item has no custom SEO title or description."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Defaults"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Noindex by default"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Ask search engines not to index this content type. Individual items can override this."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Include in XML sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "SEO analysis"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Score items of this type automatically when saved."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Default schema type"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Advanced types (Product, Recipe, Event…) are available in RankCraft SEO Pro."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Archive page titles and descriptions. Individual terms can override them on the term edit screen."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Noindex archives"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Disable author archives"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Redirect author archives to the homepage. Useful for single-author sites."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Noindex author archives"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Authors without published posts are always noindex."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Author archive titles"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Leave the description empty to use the author’s biographical info."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Date archives"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "January 2026"
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "Noindex date archives"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Recommended — date archives duplicate your other archives."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "%s archive"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Noindex this archive"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search results & 404"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "These pages are always noindex."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search results title"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "404 title"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "“Page not found”"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Canonical & pagination rules"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Paginated archives keep a self-referencing canonical (page 2 points to page 2), as Google recommends."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Noindex paginated archive pages"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Applies to page 2 and beyond of archives."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Noindex empty taxonomy archives"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Templates for SEO titles and descriptions across your site. Use variables so every page gets a unique, accurate title."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Global Meta"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Archives"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Custom schema"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "JSON-LD copied."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Copy failed — select the code and copy manually."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "RankCraft SEO outputs one connected JSON-LD graph per page: WebSite, WebPage, Organization or Person, Article/BlogPosting and BreadcrumbList."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Basic schema (active)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Configured from your site settings — no setup per post required."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Knowledge graph settings"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Default type per post type"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Templates, conditions, multiple schemas per page and custom properties."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Open Schema Builder"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Build Product, FAQ, HowTo, Event, Recipe, LocalBusiness and custom schema with a visual builder, display conditions and validation."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "JSON-LD preview"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Exactly what is printed on the page."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Preview another page…"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Choose content to preview"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "No structural errors found."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Copy"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Open Schema.org validator"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "The validator opens in a new tab; paste the copied code there. RankCraft SEO does not send your content anywhere."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Sitemap cache cleared and rebuilt on next request."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "XML sitemaps help search engines discover your content. Submit the index URL in Google Search Console and Bing Webmaster Tools."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search engines are discouraged from indexing this site (Settings → Reading). The sitemap is still generated but will not be used."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "A physical sitemap file exists in your site root. Delete it so the dynamic sitemap can be served."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Sitemap index"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "%1$d URLs · last regenerated %2$s"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "automatically on change"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Disabled"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Files"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "The RankCraft SEO sitemap is turned off. WordPress’ built-in sitemap (/wp-sitemap.xml) is used instead."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Advanced sitemaps"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Video sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Help Google find videos embedded in your content."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "News sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Google News sitemap for articles published in the last 48 hours."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Per post type rules"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Priorities, change frequencies and conditional exclusions per content type."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "HTML sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "A visitor-facing list of your content. Add this shortcode to any page:"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Optional attributes: post_types=\"post,page\" taxonomies=\"category\" limit=\"200\". Uses the same inclusion rules as the XML sitemap."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Enable XML sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Include images"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Featured images and images in content (same domain)."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Author sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Links per sitemap"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "10–50,000. Lower values are faster to generate."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Cache lifetime (hours)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "0 disables caching. Cache is cleared whenever content changes."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Included content"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Noindexed types and items are always excluded."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Set to noindex in Titles & Meta"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Exclusions"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Comma-separated IDs. You can also exclude a single item from its editor panel."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Exclude posts / pages (IDs)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Exclude terms (IDs)"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "ALT text saved."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "in"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 #, js-format
 msgid "ALT text for %s"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Use suggestion"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "ALT text describes images for screen readers and image search. Find images without it and fix them here."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Images in library"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Missing ALT text"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Missing title"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "ALT coverage"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search images…"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Search images"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Filter"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Missing ALT"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "All images"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Every image has ALT text"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "No images found"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Automatic ALT fallback"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Adds ALT text on the frontend when an image has none. Your media library is not changed."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Add missing ALT attributes"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "ALT template"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Variables:"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Set title from filename on upload"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Bulk ALT editing"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Update ALT text for hundreds of images at once."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "AI ALT generation"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Describe images automatically with your configured AI provider."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Missing ALT reports"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Scheduled reports of images missing ALT text across all content."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Output tags when another SEO plugin is active"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Off by default to prevent duplicate titles, descriptions and schema."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Links & cleanup"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Redirect attachment pages"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Send attachment URLs to the parent post (or homepage) with a 301 redirect."
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "Add nofollow to external links"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Applies to links in post content. Add rel=\"dofollow\" to a link to skip it."
 msgstr ""
 
-#: build/admin.js:573
-#: build/admin.js:581
+#: build/admin.js:554
+#: build/admin.js:562
 msgid "Open external links in a new tab"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Remove shortlink tag"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Remove RSD link"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Remove WordPress generator tag"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Strip category base"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "/category/news/ becomes /news/. Old URLs redirect with a 301. Avoid if a page and a category share a slug."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Remove ?replytocom from URLs"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Stops crawlers from indexing a copy of the post for every comment reply link."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Add nofollow to image file links"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Links that point directly to .jpg, .png, .webp … files."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "RSS feed content"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Added before/after each item in your feeds, e.g. to credit the original when content is scraped. Variables: %%postlink%% %%sitelink%% %%authorlink%% %%title%% %%sitename%%"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Before content"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "After content"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "WordPress serves a virtual robots.txt. Enter custom rules to replace the default ones."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "A physical robots.txt file exists in your site root and overrides these settings."
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Custom rules"
 msgstr ""
 
-#: build/admin.js:573
+#: build/admin.js:554
 msgid "Leave empty to keep WordPress defaults."
 msgstr ""
 
-#: build/admin.js:575
+#: build/admin.js:556
 msgid "Add sitemap URL"
 msgstr ""
 
-#: build/admin.js:575
+#: build/admin.js:556
 msgid "Current live output"
 msgstr ""
 
-#: build/admin.js:575
+#: build/admin.js:556
 msgid "Save to refresh the preview."
 msgstr ""
 
-#: build/admin.js:575
-msgid "Cache analysis results"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Identical content is not re-analyzed until the cache expires."
-msgstr ""
-
-#: build/admin.js:575
-msgid "Analysis cache (hours)"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Sitemap cache (hours)"
-msgstr ""
-
-#: build/admin.js:575
-msgid "The admin interface loads only on RankCraft SEO screens and the post editor. No scripts are added to your public pages."
-msgstr ""
-
-#: build/admin.js:575
-msgid "Enable breadcrumbs"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Also adds BreadcrumbList schema."
-msgstr ""
-
-#: build/admin.js:575
-msgid "Show homepage link"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Show current page"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Home label"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Prefix"
-msgstr ""
-
-#: build/admin.js:575
-msgid "You are here:"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Search prefix"
-msgstr ""
-
-#: build/admin.js:575
-msgid "404 label"
-msgstr ""
-
-#: build/admin.js:575
-msgid "How to display breadcrumbs"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Block editor / site editor:"
-msgstr ""
-
-#: build/admin.js:575
-msgid "add the “RankCraft Breadcrumbs” block."
-msgstr ""
-
-#: build/admin.js:575
-msgid "Shortcode:"
-msgstr ""
-
-#: build/admin.js:575
-msgid "Theme template (PHP):"
-msgstr ""
-
-#: build/admin.js:577
-#: build/admin.js:579
-#: build/admin.js:581
-msgid "Preview"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Post title"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Site verification"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Paste the verification code (or the whole meta tag). Tags are printed on the homepage only."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Choose which roles can manage RankCraft SEO settings and edit SEO fields on content. Administrators always have full access."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Role"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Manage settings & tools"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Edit content SEO"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Editing content SEO still requires permission to edit that content."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Analyzer thresholds"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Minimum words"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Title min"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Title max"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Description min"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Description max"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Show Pro feature hints"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Small, dismissible tips about RankCraft SEO Pro inside these screens."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Remove all data on uninstall"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Off by default: deleting the plugin keeps your SEO titles, descriptions and settings. Turn on only if you want everything erased."
-msgstr ""
-
-#: build/admin.js:577
-msgid "When you delete RankCraft SEO from the Plugins screen, all of its data will be permanently removed."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Activity log"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Stored locally in your database. Never transmitted."
-msgstr ""
-
-#: build/admin.js:577
-msgid "No activity yet."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Instant Indexing (IndexNow)"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Tells Bing, Yandex, Seznam, Naver and other IndexNow search engines when content is published, updated or removed. No account needed. Google does not use IndexNow."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Enable Instant Indexing"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Submit automatically"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Skipped on local and development sites."
-msgstr ""
-
-#: build/admin.js:577
-msgid "Content types to submit"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Submit URLs"
-msgstr ""
-
-#: build/admin.js:577
-msgid "Key file:"
-msgstr ""
-
-#: build/admin.js:578
-msgid "URLs, one per line"
-msgstr ""
-
-#: build/admin.js:578
-msgid "Submit"
-msgstr ""
-
-#: build/admin.js:578
-#: build/admin.js:581
-msgid "When"
-msgstr ""
-
-#: build/admin.js:578
-#: build/admin.js:579
-#: build/admin.js:581
-msgid "Source"
-msgstr ""
-
-#: build/admin.js:578
-msgid "Response"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Serves /llms.txt, a Markdown index of your most important indexable content for AI tools (llmstxt.org). Noindexed content is never listed."
-msgstr ""
-
-#: build/admin.js:579
-msgid "Enable llms.txt"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Content types"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Items per content type"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Introduction"
-msgstr ""
-
-#: build/admin.js:579
-msgid "View llms.txt"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Link counts appear in Content SEO; suggestions appear in the editor sidebar."
-msgstr ""
-
-#: build/admin.js:579
-msgid "Link counter & suggestions"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Show internal link suggestions in the editor"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Number of suggestions"
-msgstr ""
-
-#: build/admin.js:579
-msgid "%%name%% is the member or group name."
-msgstr ""
-
-#: build/admin.js:579
-msgid "Member profile title"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Group title"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Noindex member profiles"
-msgstr ""
-
-#: build/admin.js:579
-msgid "Noindex groups"
-msgstr ""
-
-#: build/admin.js:579
-msgid "SEO Settings"
-msgstr ""
-
-#: build/admin.js:579
-msgid "General"
-msgstr ""
-
-#: build/admin.js:579
-#: build/editor.js:166
-msgid "Advanced"
-msgstr ""
-
-#: build/admin.js:579
+#: build/admin.js:556
+#: build/admin.js:560
 msgid "Performance"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:556
+msgid "Cache analysis results"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Identical content is not re-analyzed until the cache expires."
+msgstr ""
+
+#: build/admin.js:556
+msgid "Analysis cache (hours)"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Sitemap cache (hours)"
+msgstr ""
+
+#: build/admin.js:556
+msgid "The admin interface loads only on RankCraft SEO screens and the post editor. No scripts are added to your public pages."
+msgstr ""
+
+#: build/admin.js:556
+msgid "Enable breadcrumbs"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Also adds BreadcrumbList schema."
+msgstr ""
+
+#: build/admin.js:556
+msgid "Show homepage link"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Show current page"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Home label"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Prefix"
+msgstr ""
+
+#: build/admin.js:556
+msgid "You are here:"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Search prefix"
+msgstr ""
+
+#: build/admin.js:556
+msgid "404 label"
+msgstr ""
+
+#: build/admin.js:556
+msgid "How to display breadcrumbs"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Block editor / site editor:"
+msgstr ""
+
+#: build/admin.js:556
+msgid "add the “RankCraft Breadcrumbs” block."
+msgstr ""
+
+#: build/admin.js:556
+msgid "Shortcode:"
+msgstr ""
+
+#: build/admin.js:556
+msgid "Theme template (PHP):"
+msgstr ""
+
+#: build/admin.js:558
+#: build/admin.js:560
+#: build/admin.js:562
+msgid "Preview"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Post title"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Site verification"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Paste the verification code (or the whole meta tag). Tags are printed on the homepage only."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Choose which roles can manage RankCraft SEO settings and edit SEO fields on content. Administrators always have full access."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Role"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Manage settings & tools"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Edit content SEO"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Editing content SEO still requires permission to edit that content."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Analyzer thresholds"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Minimum words"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Title min"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Title max"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Description min"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Description max"
+msgstr ""
+
+#: build/admin.js:558
+#: build/admin.js:562
+msgid "Data"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Show Pro feature hints"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Small, dismissible tips about RankCraft SEO Pro inside these screens."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Remove all data on uninstall"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Off by default: deleting the plugin keeps your SEO titles, descriptions and settings. Turn on only if you want everything erased."
+msgstr ""
+
+#: build/admin.js:558
+msgid "When you delete RankCraft SEO from the Plugins screen, all of its data will be permanently removed."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Activity log"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Stored locally in your database. Never transmitted."
+msgstr ""
+
+#: build/admin.js:558
+msgid "No activity yet."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Instant Indexing (IndexNow)"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Tells Bing, Yandex, Seznam, Naver and other IndexNow search engines when content is published, updated or removed. No account needed. Google does not use IndexNow."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Enable Instant Indexing"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Submit automatically"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Skipped on local and development sites."
+msgstr ""
+
+#: build/admin.js:558
+msgid "Content types to submit"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Submit URLs"
+msgstr ""
+
+#: build/admin.js:558
+msgid "Key file:"
+msgstr ""
+
+#: build/admin.js:559
+msgid "URLs, one per line"
+msgstr ""
+
+#: build/admin.js:559
+msgid "Submit"
+msgstr ""
+
+#: build/admin.js:559
+#: build/admin.js:562
+msgid "When"
+msgstr ""
+
+#: build/admin.js:559
+#: build/admin.js:560
+#: build/admin.js:562
+msgid "Source"
+msgstr ""
+
+#: build/admin.js:559
+msgid "Response"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Serves /llms.txt, a Markdown index of your most important indexable content for AI tools (llmstxt.org). Noindexed content is never listed."
+msgstr ""
+
+#: build/admin.js:560
+msgid "Enable llms.txt"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Content types"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Items per content type"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Introduction"
+msgstr ""
+
+#: build/admin.js:560
+msgid "View llms.txt"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Link counts appear in Content SEO; suggestions appear in the editor sidebar."
+msgstr ""
+
+#: build/admin.js:560
+msgid "Link counter & suggestions"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Show internal link suggestions in the editor"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Number of suggestions"
+msgstr ""
+
+#: build/admin.js:560
+msgid "%%name%% is the member or group name."
+msgstr ""
+
+#: build/admin.js:560
+msgid "Member profile title"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Group title"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Noindex member profiles"
+msgstr ""
+
+#: build/admin.js:560
+msgid "Noindex groups"
+msgstr ""
+
+#: build/admin.js:560
+msgid "SEO Settings"
+msgstr ""
+
+#: build/admin.js:560
+#: build/editor.js:171
+msgid "Advanced"
+msgstr ""
+
+#: build/admin.js:560
 msgid "Webmaster Tools"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Links & community"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Other"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "Import from %s complete."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "SEO data found: %1$d content items, %2$d terms."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "No data found on this site."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Detected"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Not found"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "Already set in RankCraft SEO with different values: %d. These are skipped unless you choose to overwrite."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Overwrite existing RankCraft SEO values"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Previous values are backed up so you can roll back."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Import title templates & site settings"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "%1$d of %2$d processed · %3$d imported · %4$d skipped"
 msgstr ""
 
-#: build/admin.js:579
-#: build/admin.js:581
+#: build/admin.js:560
+#: build/admin.js:562
 msgid "Done"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Some items failed:"
 msgstr ""
 
-#: build/admin.js:579
-#: build/admin.js:580
+#: build/admin.js:560
+#: build/admin.js:561
 msgid "Import"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "Import preview — %s"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "A sample of what will be imported (values already converted to RankCraft variables)."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "No sample available."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "%d redirects imported. You can roll this back under Status & Tools → Migrations."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Import redirects"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Existing rules and duplicates are skipped; nothing is overwritten."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "%d rules found"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "Import %d"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "%1$d new · %2$d already exist · %3$d invalid · %4$d unsupported"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "Rolled back. %d values restored."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Data is read directly from your database — the other plugin does not need to be active. Every import is backed up so it can be rolled back."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Migration history"
 msgstr ""
 
-#: build/admin.js:579
-#: build/admin.js:581
+#: build/admin.js:560
+#: build/admin.js:562
 msgid "Rolled back"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Imported"
 msgstr ""
 
-#: build/admin.js:579
-#: build/admin.js:581
+#: build/admin.js:560
+#: build/admin.js:562
 msgid "Roll back"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "No imports yet"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Migration logs"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Roll back this import?"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Every RankCraft SEO value changed by this import is restored to what it was before. Changes you made afterwards to the same fields are also reverted."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "File is too large (20 MB max)."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "This is not a valid RankCraft SEO export file."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "Restored %1$d items and %2$d terms (%3$d not matched)."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Export"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Download a JSON backup of RankCraft SEO data."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Post & term SEO data"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Download export"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Restore from backup"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Content is matched by ID and slug, so backups also work on staging copies."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Choose a .json export file"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Exported:"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "From:"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "%1$d items, %2$d terms"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "includes settings"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Restore"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Migrate from Yoast SEO, Rank Math, All in One SEO or SEOPress (including redirects), and back up your RankCraft SEO data."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Import from other plugins"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Export & backup"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Generate SEO copy with the AI provider of your choice."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Use your own OpenAI-compatible API key to draft titles, descriptions, FAQs and ALT text. Requests are only sent when you click generate."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "SEO title and description generation"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Keyword suggestions"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Content optimization tips"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Outlines and heading suggestions"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "FAQ and schema generation"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Image ALT generation"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "301 Moved permanently"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "302 Found (temporary)"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "307 Temporary redirect"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "410 Content deleted"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "451 Unavailable for legal reasons"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Exact"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Contains"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Starts with"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Ends with"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Regex (Pro)"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Redirect saved."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Edit redirect"
 msgstr ""
 
-#: build/admin.js:579
-#: build/admin.js:580
+#: build/admin.js:560
+#: build/admin.js:561
 msgid "Add redirect"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Paths are matched without the domain, case-insensitively, ignoring a trailing slash."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Source URL"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "PHP regular expression, e.g. ^/blog/(\\d+)/(.*)$"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "e.g. /old-page/"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Part of the path, e.g. /old-blog/ (matched without the domain, lower-case)"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Match"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Redirect type"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Destination URL"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Use $1, $2… for captured groups."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "A path on this site (/new-page/) or a full URL."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Notes"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Save redirect"
 msgstr ""
 
-#: build/admin.js:579
-#: build/admin.js:581
+#: build/admin.js:560
+#: build/admin.js:562
 msgid "Done."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 #, js-format
 msgid "Matches → %1$d %2$s"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "No redirect matches this URL."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Search source, destination or notes…"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Search redirects"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "All statuses"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Inactive"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Test a URL…"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Test URL"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Test"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Activate"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Deactivate"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Delete"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Destination"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Type"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Hits"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Select"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "No redirects yet"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Search URLs…"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Search 404s"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Sort"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Most recent"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Most hits"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Clear the whole 404 log?"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Clear log"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Last seen"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Referrer"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Redirected"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Redirect"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "No 404 errors recorded"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Broken URLs visitors hit are listed here (no IP addresses are stored)."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Import CSV"
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Header row required: source,target,code,match_type,status,notes (only source and target are mandatory)."
 msgstr ""
 
-#: build/admin.js:579
+#: build/admin.js:560
 msgid "Choose CSV file"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "CSV content"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Update redirects that already exist"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 #, js-format
 msgid "%1$d created, %2$d updated, %3$d skipped."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "All redirects with their hit counts."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Download CSV"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Run redirects"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "404 monitor"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Records URL, hit count, referrer and user agent. No IP addresses."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Record referrer"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Redirect old URLs automatically"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "When the slug or parent of published content or a category changes, a 301 from the old URL is added."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Fallback for 404 pages"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "What visitors get when no page and no redirect matches. Showing the 404 page is best for SEO."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Show the 404 page (recommended)"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "301 to the home page"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "301 to a custom URL"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Fallback URL"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Maximum 404 log rows"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Ignore 404s containing (one per line)"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "301, 302, 307, 410 and 451 redirects (exact, contains, starts with, ends with), hit counters, import/export and a 404 monitor. Regex rules come with RankCraft SEO Pro."
 msgstr ""
 
-#: build/admin.js:580
-#: build/admin.js:581
-msgid "Redirects"
-msgstr ""
-
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Total hits"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Categories & Rules"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Business details for LocalBusiness structured data, printed on the homepage and your contact/about page. Show them anywhere with [rankcraft_local]."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Enable Local SEO"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Schema is not printed until these are filled in:"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Business information"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Business type"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Business name"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Contact page"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Also gets the LocalBusiness schema."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Auto (slug contact/location)"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "About page"
 msgstr ""
 
-#: build/admin.js:580
-#: build/editor.js:166
+#: build/admin.js:561
+#: build/editor.js:171
 msgid "None"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Image"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Location"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Country (ISO code)"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Latitude"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Longitude"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Opening hours"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Google Business Profile, Facebook, Yelp, TripAdvisor…"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Profile URL"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 #: build/blocks.js:1
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Remove"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "LocalBusiness JSON-LD (saved values)"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "WooCommerce is not active."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Product rich results and store-specific SEO rules. Product titles, descriptions and category SEO use the regular RankCraft SEO fields."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Published products"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Store currency"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Product schema"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Product schema (price, SKU, availability, images, reviews)"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Remove WooCommerce’s own product markup"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Prevents two competing Product entities on the same page."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Breadcrumbs follow product categories automatically."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Noindex cart, checkout and account pages"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Noindex products hidden from the catalog"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Brand and GTIN from attributes or custom fields"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Map a product attribute to the schema brand and a custom field to GTIN."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Variation canonicals"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Point ?attribute_… variation URLs to the main product."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Preview: latest product"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "No data for this period"
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Impr."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Pos."
 msgstr ""
 
-#: build/admin.js:580
+#: build/admin.js:561
 msgid "Connect your Google account and select a Search Console property in the Google Integrations tab to see real search data."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search Console data is ~3 days behind"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Date range"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "Last %d days"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "All countries"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Device"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "All devices"
 msgstr ""
 
-#: build/admin.js:581
-#: build/editor.js:166
+#: build/admin.js:562
+#: build/editor.js:171
 msgid "Desktop"
 msgstr ""
 
-#: build/admin.js:581
-#: build/editor.js:166
+#: build/admin.js:562
+#: build/editor.js:171
 msgid "Mobile"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Tablet"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "CSV"
 msgstr ""
 
-#: build/admin.js:581
-msgid "Impressions"
-msgstr ""
-
-#: build/admin.js:581
-msgid "Search performance"
-msgstr ""
-
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Top queries"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Query"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Top pages"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Devices"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Countries"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Your Google account is connected."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google access was not granted. Click “Connect Google account” to try again."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "No Search Console or Google Analytics permission was granted. Connect again and allow at least one of them."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The Google sign-in expired, was opened in another browser or was started by another user. Try again."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The Google connection service or Google is temporarily unavailable. Try again in a few minutes."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google rejected the OAuth client in this server’s configuration. Check the Client ID and Client Secret."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google did not accept the redirect URI of this server’s own OAuth client."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google’s authorization code had expired or was already used. Click “Connect Google account” again."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The RankCraft Google connection is temporarily misconfigured, so Google refused the sign-in. RankCraft has to fix this; please try again later or contact RankCraft support."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "both a Client ID and a Client Secret are needed"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "the Client ID does not have the expected format"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "the Client Secret does not have the expected format"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "the redirect URI is not valid for this site"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "the configuration file could not be read"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Reconnect"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "This website is paired with a NextPress Hub but not linked to a NextPress customer account yet. Add it to your account in the NextPress Hub to connect Google."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The NextPress Hub could not be reached; showing the last known connection."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The address of the RankCraft Google connection service on this site is not valid (it must use https)."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "This server has its own Google OAuth configuration, but it is ignored because %s. The RankCraft connection is used instead."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google access for this website was revoked or has expired (for example after removing access in the Google account or a password change)."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google could not be reached on the last attempt. Your connection is kept and will be retried automatically."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The Google OAuth client in this server’s configuration changed since the account was connected."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search Console and Google Analytics access are not granted yet."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Analytics access is not granted yet."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Sitemap submission needs permission to manage Search Console."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search Console access is not granted yet."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google connection refreshed."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Needs attention"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Connected"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Reconnect needed"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Not connected"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google account"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Shared NextPress connection: your NextPress Hub, the Connector and RankCraft SEO use the same Google account, so you sign in once. Sign-in happens on your NextPress Hub."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Uses the Google OAuth client from this server’s configuration."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "One connection for Search Console and Google Analytics on this website."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Sign in with the Google account that can see this website in Search Console and Google Analytics. No Google Cloud setup is needed."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Account"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "%1$s · %2$s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Access"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search Console"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Analytics"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Refresh connection"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Switch account"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Disconnect this website"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Disconnect Google account"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "You will be sent to Google to sign in and choose what RankCraft SEO may read. Access is read-only; tokens are encrypted on the server and never shown in the browser."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Reconnect Google account"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Forget this account"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Manage the Google connection in your NextPress Hub"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Disconnect this website?"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Disconnect Google account?"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "This website’s Search Console and Google Analytics properties are removed in your NextPress Hub; the Hub, the Connector and RankCraft SEO all show it as disconnected. Your other websites keep their connection. If this was your last website, the Google connection itself ends."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "RankCraft SEO stops reading Search Console and Google Analytics data for this website and forgets the selected properties. Other websites are not affected."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Disconnect"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google account disconnected."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Environment variables"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "wp-config.php constants"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Configuration file"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "NextPress Hub Google client"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Database (earlier version)"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "RankCraft Google OAuth service"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Running"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Not configured"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "This server signs customer websites in to Google with the platform’s single OAuth client. Credentials are read from the server configuration and never shown here."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "OAuth client"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Registered websites"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Connected websites"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search Console property"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Choose the property of this website. Data is read-only and cached."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The connected Google account has no verified Search Console property. Add and verify this website in Google Search Console, then reload this page — or switch to the account that owns it."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Property"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Property saved."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Select a property…"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Unavailable"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "this site"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Last synchronization"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Not yet"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "The last automatic synchronization failed: %s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search Console data synchronized."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Synchronize now"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search Console access is not granted. Reconnect and allow Search Console."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Connect a Google account first."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Sitemap submitted to Google."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Sitemaps in Search Console"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "What Google knows about this property’s sitemaps."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "No sitemap submitted yet"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Issues"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Last read by Google"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Pending"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Processed"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The shared NextPress connection is read-only: sitemaps are listed here and submitted in Google Search Console."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Allow sitemap submission"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Asks Google for permission to manage Search Console (needed to submit sitemaps). Off keeps the connection read-only."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "Submit %s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Reconnect your Google account to grant the permission."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Page path"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Page title"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Landing page"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Channel"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Analytics property saved."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Analytics 4 property"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Choose the account, property and web data stream of this website."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "The connected Google account has no Google Analytics 4 property. Create one in Google Analytics, or switch to the account that has access."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Web data stream"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Optional. Its Measurement ID can be used for the GA4 tag below."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "No stream"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "Use %s for the GA4 tag on this site"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Save property"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Selected"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "The last automatic Google Analytics synchronization failed: %s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Analytics access is not granted. Reconnect and allow Google Analytics."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Active users"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Sessions"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Views"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Engagement rate"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "Avg. session %s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Users, sessions and views"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Users"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Breakdown"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Dimension"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Engagement"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Analytics 4 tag"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Adds the GA4 tag (gtag.js) to your site. Off until you enter a Measurement ID. Mention Google Analytics in your privacy policy, and use the rankcraft_seo_ga4_print filter if a consent plugin should decide."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Measurement ID"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Format G-XXXXXXXXXX. Empty = no tag."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Do not track administrators"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Track positions of chosen keywords"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Position, clicks and impressions per keyword, compared with the previous period."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Up to 16 months of history"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Free shows the last 90 days."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Real data from Google Search Console and Google Analytics. Nothing is estimated."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Index status"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Integrations"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "%s turned on. Reloading…"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "%s turned off. Its data is kept. Reloading…"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Turn features on or off. A switched-off module loads no code and adds nothing to your pages; its settings and data are kept."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "Needs %s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Database version"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Database server"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Multisite"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "PHP memory limit"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Permalink structure"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Discourage search engines"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Environment type"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Recalculate SEO scores"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Re-run the analysis for all content (in batches of 25)."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Recount links"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Rebuild internal/external/incoming link counts for all published content."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Clear sitemap & llms.txt cache"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Sitemaps are rebuilt on the next request."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Clear analysis cache"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Cached SEO analysis results are removed."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Flush rewrite rules"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Fixes 404s on sitemap URLs or after changing the category base."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Reset redirect hit counters"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Sets all hit counts to zero. Redirects are kept."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Clear 404 log"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Deletes all recorded 404 URLs."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Reset all settings"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Back to defaults. A snapshot is kept under Migrations so you can restore it. SEO data on posts is not touched."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "%s — are you sure?"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "Done: %s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Run"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Will be copied"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Already in place"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Skipped: Free already has data"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Skipped: already set in Free"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Nothing to move"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Pro → Free data move"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Redirect import"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Settings reset"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Variable repair (1.0.x)"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Migrations"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "RankCraft SEO 1.1 moved Redirections, the 404 Monitor, Local SEO, WooCommerce and Search Console from Pro into Free. Pro data is only read, Free data is never overwritten, and every step can be rolled back."
 msgstr ""
 
-#: build/admin.js:581
-msgid "Data"
-msgstr ""
-
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "404 log"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "rows"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Settings:"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Run again (fills only empty data)"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Log"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Nothing has been migrated or imported yet."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "What"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Details"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "%1$d created from %2$s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "%1$d settings, %2$d post fields, %3$d term fields"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Roll this back?"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Yes"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "No"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "System information, maintenance tools and the migration log."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
+msgid "Setup wizard"
+msgstr ""
+
+#: build/admin.js:562
 msgid "Settings → Reading → \"Discourage search engines\" is on. Search engines are asked not to index this site."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Other SEO plugins are active:"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
+msgid "System"
+msgstr ""
+
+#: build/admin.js:562
 msgid "Database & scheduled tasks"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Table"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Rows"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Missing"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Scheduled task"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Next run"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Personal blog"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "News / magazine"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Online shop"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Company / organization"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Portfolio / personal brand"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Your site"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Search engines"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Setup saved."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "A few questions to configure RankCraft SEO for your site. You can change everything later."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Skip setup"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "Let’s set up SEO for %s."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Easy — recommended settings, fewer questions"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Advanced — review every option"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Your permalinks are set to \"Plain\". Choose a readable structure in Settings → Permalinks for better URLs and working sitemaps."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "These SEO plugins are active and would output duplicate tags:"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Import their data, then deactivate them."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Data found from:"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Import it (with preview and rollback)"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "What kind of site is this?"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Your name"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Logo"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Square, at least 112×112 px."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Default social sharing image"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Used when a page has no featured image. 1200×630 px works best."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "XML sitemap"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Submit /sitemap_index.xml in Google Search Console."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Include images in the sitemap"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Noindex empty category and tag archives"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Redirect attachment pages to their parent"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Strip the category base (/category/) from URLs"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Old URLs are redirected with a 301."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Google Analytics 4 Measurement ID (optional)"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Adds the GA4 tag. Connect Search Console later under Analytics."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 #, js-format
 msgid "needs %s"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "RankCraft SEO is set up."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Next: add a focus keyword to your most important pages, connect Search Console under Analytics, and submit your sitemap."
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Go to the dashboard"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Back"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Continue"
 msgstr ""
 
-#: build/admin.js:581
+#: build/admin.js:562
 msgid "Save and finish"
 msgstr ""
 
@@ -6292,444 +6424,444 @@ msgstr ""
 msgid "Step"
 msgstr ""
 
-#: build/editor.js:164
+#: build/editor.js:169
 msgid "One per line"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Add"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Rich result"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Adds a structured-data node for this content. Values may use variables such as %%title%%, %%excerpt%% and %%featured_image%%."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Fill in the fields marked * or search engines will ignore this rich result."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Internal link suggestions"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Suggest"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "No related published content found yet."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Anchor idea: “%s”"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Copied"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Copy URL"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "The changes could not be saved."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "The post could not be saved. Check your connection and try again."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "WordPress saved the URL slug as \"%s\"."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Not analyzed yet"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Excellent"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Needs improvement"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "RankCraft SEO: the score could not be calculated. Click to open the SEO panel."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "RankCraft SEO: analyzing…"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "RankCraft SEO Score: not analyzed yet"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "RankCraft SEO Score: %1$d (%2$s)"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Open the RankCraft SEO panel"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Headings"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Readability (Flesch)"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "SEO analysis details"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Every check for this post, including unsaved changes in the editor."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "%1$d / 100 · %2$s"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "%1$d passed · %2$d warnings · %3$d critical"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "analyzed at %s"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Analyzing…"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "No analysis yet. Start writing to see your score."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Open the saved version in SEO Analyzer"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Analyze again"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Edit SEO Details"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "SEO"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Social"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "SEO score %1$d · %2$s"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Start writing to see your score."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Analyze Again"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "View Details"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "e.g. vegan banana bread"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Search preview"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Desktop preview"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Mobile preview"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "AI title & description generation"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Robots: index"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "This post type is noindex by default."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "This post type is indexed by default."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Default for post type"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Don’t follow links on this page"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Leave empty to use this page’s own URL."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Leave fields empty to reuse the SEO title, description and featured image."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Facebook / Open Graph title"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Open Graph description"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Social image"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "X / Twitter title"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "X / Twitter description"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "X / Twitter image"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Schema type"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Default for this post type: %s"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Default"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "None (no article schema)"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "WebPage, WebSite, Organization and BreadcrumbList are added automatically. Use the FAQ and How-to blocks for those rich results."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Schema templates, multiple & custom schema"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "%1$d characters (recommended %2$d–%3$d)"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "No meta description. Search engines will pick a snippet from the page."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Add the focus keyword \"%s\" to the title."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Use the focus keyword \"%s\" in the description."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Move the focus keyword closer to the start of the title."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Contains the focus keyword."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "The description contains the focus keyword."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Empty: the title template is used (%s)."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Too long: search engines will cut it off. Keep the important words first."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Too short: describe the page in a few more words."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Room to spare: add a benefit or detail to use the space."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Good length."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Wide letters: Google may still shorten this title in results."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Empty: the description template is used (%s). A hand-written description usually earns more clicks."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Too long: the end will be cut off in results."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Too short: summarise the page and why it is worth a click."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Could be a little longer: add a detail or a call to action."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Google may shorten this description on this device."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Enter a URL slug."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "The slug is too long (200 characters at most)."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Use letters or numbers in the slug."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Will be saved as \"%s\"."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Already used by the %1$s \"%2$s\". WordPress would change it to \"%3$s\"."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "This slug is already in use or reserved by WordPress. Suggested: \"%s\"."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "The slug could not be checked. Try again."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Choose a URL slug that is not already in use."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "SEO details saved."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Optimize your title, description, and URL slug for better search visibility."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "%1$d characters · recommended %2$d–%3$d"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "URL slug"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 #, js-format
 msgid "Use \"%s\""
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Your permalink settings do not show the slug in this URL. It is still saved and used if they change."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "This post is live: changing the slug changes its address. Consider adding a redirect from the old URL."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Google search preview"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Preview device"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Discard changes?"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Discard your unsaved changes?"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Keep editing"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Saves only these fields. Other unsaved edits stay unsaved."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Saves the post as a draft with these changes."
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Saving…"
 msgstr ""
 
-#: build/editor.js:166
+#: build/editor.js:171
 msgid "Save Changes"
 msgstr ""

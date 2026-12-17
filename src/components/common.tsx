@@ -24,3 +24,4 @@ export {
   NpPrimaryButton as PrimaryButton,
   NpSecondaryButton as SecondaryButton,
 } from './np/feedback';
+export { DayChart, MetricStrip } from './charts';

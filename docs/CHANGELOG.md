@@ -2,6 +2,36 @@
 
 Versions before 2.0.0 were released as **NexPress SEO**.
 
+## 2.3.0 — 2026-12-18
+**PixelCraft UI, one to one.** PixelCraft is the master reference; RankCraft differs only in branding, navigation and SEO content.
+- Tokens: the PixelCraft HSL variables (`--background`, `--canvas`, `--primary`, `--muted-foreground`, `--sidebar*`, `--radius` …) defined on `.nxseo-app`; the shared preset maps Tailwind colours to `hsl(var(--x))`, so opacity modifiers (`bg-primary/85`, `bg-sidebar-accent/60`) work as in PixelCraft. Font stack `'Geist Variable', system-ui, sans-serif`.
+- Components ported from PixelCraft `src/components/ui`: Button (no border except outline, `hover:bg-primary/85`, sizes incl. `inline`), Badge/ProBadge, Card (+ title without icons), Table (muted 12 px header with a rule, 10×12 px cells, 20 px at card edges), Switch, Input/Textarea (global focus ring), **Select (Radix, new `@radix-ui/react-select`; drop-in for `<option>` children and `onChange` events)**, Tabs, Tooltip, Dialog, Menu, Skeleton, **toasts on `sonner`** (same `toast` API). PixelCraft `bits`: Empty, ErrorState, SwitchRow, SaveBar, ProNote; Section rows applied to cards that hold setting rows.
+- Layout = PixelCraft `AppLayout`: flat dark sidebar (w-60 / w-16, tooltips when collapsed, mobile drawer, PRO badges, membership + version, Collapse), header with the page title (`Section / Page` for a section's other pages), search, notifications with a dot, documentation, membership button; content `max-w-[1240px] p-4 sm:p-6`; no footer. Account menu and footer links removed (WordPress admin bar already has them; Support is the documentation button; Status is under Settings).
+- Navigation: 16 sections (`SPECS` in `src/admin/layout.tsx`). Multi-page sections show the pages as tabs; Settings and Import & Export merge them into their own tab row (`<TabsList section>`), so each screen keeps one tab row. Pro pages without access and Local SEO switched off render in-app views (no broken admin URLs).
+- `PageHeader` renders only page actions (the title is in the header).
+- `ProLock` = PixelCraft CDN page (Empty + ProNote); `ProFeatureGate` = ProNote; `UpgradeTip`/`LockedItem` dashed PixelCraft style.
+- PHP: `Admin::body_class()` adds `folded` on RankCraft screens. `Admin::align_submenu()` makes the WordPress RankCraft SEO menu list the same 16 sections (same names and order) as the app sidebar; pages shown as tabs inside a section stay registered but are hidden from that menu (no duplicate entries).
+- Membership = PixelCraft Membership page: status card (shield, message, Verify membership), two-column facts, actions row, settings row for the grace period, Support card, and "Free and Pro compared" built from the feature registry. Free without Pro shows the PixelCraft Free membership screen (sidebar footer and header button open it). NextPress Hub is no longer a Settings tab; its header title is "Membership".
+- One tab row per screen: a section's pages merge into the page's own tabs; a crowded row (Settings) puts them under "More"; tab rows scroll without a visible scrollbar.
+
+## 2.2.0 — 2026-12-17
+**Complete Free + Pro admin redesign**, using the PixelCraft plugin source as the UI/UX reference (layout, tokens, component patterns). RankCraft branding and all SEO functionality are kept; nothing from PixelCraft's branding or image-optimisation features was copied.
+- Design tokens (`tailwind.preset.js`, shared byte-for-byte with Pro): zinc neutrals, `canvas` #F7F7F8, `primary` #111113, `border`/`input`, dark `sidebar` palette, soft emerald/amber/red, `shadow-card`, 10px radius. Geist Variable bundled as local woff2 (`src/styles/fonts/`, OFL licence included) — no external font requests.
+- App shell (`src/admin/layout.tsx`): `AppLayout`, `AppSidebar` (collapsible 240/64px, remembered in localStorage, tooltips when collapsed, PRO badges on locked items, membership footer), `AppHeader` (breadcrumbs, search, notifications, help, membership button, account), `AppFooter`, mobile drawer. `SaveBar` is now a floating bar shown only while there are unsaved changes.
+- Shared components restyled: Button, Input, Select, Checkbox/Switch/Radio, Card, Badge (pill), Table, Progress, Skeleton, Dialog, Dropdown, Tooltip, Tabs (underline), Notice, PageHeader, PageContainer, SettingsCard, StatCard, EmptyState, ErrorState, Toast, ProLock, UpgradeDialog.
+- New shared components exposed to Pro via `window.RankCraftSEO.ui`: `DayChart` (daily bar chart with table toggle), `MetricStrip`, `ProFeatureGate`.
+- Dashboard: metric strip, two DayCharts, workboard, health, sitemap, quick actions, activity, modules.
+- WordPress admin notices rendered as cards inside the app; `<pre>` blocks scroll instead of overflowing on mobile.
+
+## 2.1.1 — 2026-12-17
+**Dashboard redesign (main content area only).** `src/admin/pages/Dashboard.tsx` is the only source file changed; the app header, sidebar, shared components and styles are untouched.
+- KPI section cards (SEO score with rating badge, organic clicks, impressions with CTR, average position) with equal heights and a two-line footer.
+- Search performance card: area chart with a Clicks / Impressions segmented control (both series already returned by `/dashboard`); empty states for "not connected" and "not enough data".
+- SEO health card: score ring, stacked distribution bar and clickable distribution rows.
+- Tabbed data card: Recommendations (issue, severity badge, Fix), Focus keywords (keyword, page, score) and Content checks (value, open) as tables; stacked on small screens.
+- Recent activity with a link to the full activity log (managers), Sitemap and Modules cards, Quick actions.
+- Fix: the Modules card no longer shows an endless loading skeleton to users who cannot manage modules (it is hidden for them, as the data is not loaded).
+
 ## 2.1.0 — 2026-12-14
 **Block editor SEO toolbar and "Edit SEO Details" dialog.** See docs/EDITOR.md.
 - Score indicator in the editor header, immediately before Publish / Update: the live analyzer score (0–100) in a compact coloured ring (green 80+, yellow 50–79, red under 50, the analyzer's own thresholds), tooltip "RankCraft SEO Score: 92 (Excellent)", click opens and focuses the RankCraft SEO sidebar. Re-analyses (debounced) whenever the content, title, excerpt, slug or SEO fields change, also while the sidebar is closed.

@@ -4,7 +4,7 @@ Tags: seo, xml sitemap, schema, redirects, local seo
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 2.1.0
+Stable tag: 2.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -136,6 +136,24 @@ Yes. Settings are stored per site. Network activation sets up every site, and ne
 9. Modules
 
 == Changelog ==
+
+= 2.3.0 =
+* The admin now uses the PixelCraft interface one to one: same sidebar, header, tokens, typography, cards, tables, buttons, form fields, selects, switches, tabs, dialogs, menus, tooltips, toasts, empty, loading and error states.
+* New sidebar with 16 sections: SEO Overview, SEO Plugins, Analytics, SEO Analysis, Titles & Meta, Search Appearance, XML Sitemap, Schema, Redirects, 404 Monitor, Keyword Rank Tracker, SEO Audit, AI SEO, Internal Linking, Local SEO and Settings. Related pages appear as tabs inside their section; no page was removed.
+* The page title now sits in the header; the WordPress menu is folded on RankCraft screens (your own menu setting is not changed).
+* Pro features without access show PixelCraft's locked presentation (what the feature does + membership note), verified through your NextPress Hub membership.
+* No changes to settings, SEO data, REST API, sitemaps, redirects, schema or front-end output.
+
+= 2.2.0 =
+* Complete admin redesign shared by RankCraft SEO and RankCraft SEO Pro: dark collapsible sidebar with navigation groups, Pro indicators and membership status; sticky header with breadcrumbs, search, notifications, help and account menus; footer; responsive mobile navigation drawer.
+* New design system: Geist typography (bundled locally), light grey canvas, white cards, black primary accent, subtle borders, soft status colours.
+* Dashboard rebuilt as an overview: metric strip, daily Clicks and Impressions bar charts with a table view, workboard, health, sitemap, quick actions, activity and modules.
+* Restyled buttons, inputs, selects, switches, tabs, badges, dialogs, menus, tooltips, toasts, empty and loading states; WordPress admin notices shown as cards; the Save bar now appears only when there are unsaved changes.
+* Consistent locked states for Pro features (verified through your NextPress Hub membership).
+* No changes to settings, SEO data, REST API, sitemaps, redirects, schema or front-end output.
+
+= 2.1.1 =
+* Redesigned Dashboard content in the shadcn/ui dashboard style: KPI cards, search performance chart with a Clicks / Impressions switch, tabbed recommendations / focus keywords / content checks tables, activity, sitemap and module cards. Same data and actions; header and sidebar unchanged.
 
 = 2.1.0 =
 * Block editor: SEO score indicator beside the Publish button (live score from the analyzer, green / yellow / red, tooltip, opens the RankCraft SEO sidebar).
